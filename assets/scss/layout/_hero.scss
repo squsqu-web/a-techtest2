@@ -14,7 +14,7 @@
   padding: 1.6rem 1.6rem 1.8rem;
 
   position: fixed;
-  top: 32rem;
+  top: 39rem;
   right: 3rem;
 
   // ふわっと表示・非表示
@@ -29,8 +29,8 @@
 
   @include mq(lg) {
     height: 11rem;
-    top: 44rem;
-    right: 16rem;
+    top: 40rem;
+    right: 11rem;
   }
 
   &__link {
@@ -79,8 +79,8 @@
     font-weight: v.$Regular;
 
     position: absolute;
-    right: 0;
-    bottom: 0;
+    right: 1.6rem;
+    bottom: 1.8rem;
 
     @include mq(lg) {
       font-size: 1rem;

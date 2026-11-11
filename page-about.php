@@ -33,8 +33,8 @@
 
 
       <div class="p-about__heading">
-        <h2 class="p-about__title inview">わたしたちの想い</h2>
-        <p class="p-about__subtitle inview">Philosophy</p>
+        <h2 class="p-about__title p-about-page__title inview">わたしたちの想い</h2>
+        <p class="p-about-page__subtitle inview">Philosophy</p>
       </div>
 
       <div class="p-about__text-wrap p-about-page__text-wrap">

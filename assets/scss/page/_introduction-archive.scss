@@ -25,6 +25,7 @@
 
     @include mq(lg) {
       width: 92%;
+      padding: 0;
     }
   }
 
@@ -193,7 +194,7 @@
   }
 
   @include mq(lg) {
-    grid-template-columns: 30rem;
+    grid-template-columns: 32rem;
     justify-content: center;
     gap: 3rem;
     margin-bottom: 6rem;
@@ -319,4 +320,16 @@
       border: none;
     }
   }
+}
+
+
+
+.p-recruit-introduction__inner-wrap {
+  margin: 0 auto;
+  padding: 64px 0;
+
+  @include mq(lg) {
+    width: 74%;
+  }
+
 }

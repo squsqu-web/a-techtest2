@@ -9,7 +9,7 @@
 
     @include mq(lg) {
       width: 92%;
-      margin: 0 auto 4.8rem;
+      margin: 8rem auto 4.8rem;
     }
   }
 
@@ -76,7 +76,7 @@
           display: flex;
           flex-direction: column;
           align-items: flex-start;
-          gap: 0.4rem;
+          gap: 0rem;
         }
 
         // ラベル
@@ -146,4 +146,20 @@
 
 .contact-confirm-btn {
   margin: 4.8rem 0 0;
+}
+
+.p-form__privacy-contact {
+  .wpcf7-list-item label {
+    display: flex;
+    align-items: center;
+
+    @include mq(lg) {
+      align-items: flex-start;
+      gap: 1rem;
+    }
+  }
+
+  .p-form__privacy-text {
+    line-height: 1.5;
+  }
 }

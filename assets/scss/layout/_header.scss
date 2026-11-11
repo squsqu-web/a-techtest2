@@ -39,7 +39,7 @@
     @include mq(hamburger) {
       width: 100%;
       padding: 0 2rem;
-      height: 15rem;
+      height: 15.4rem;
     }
   }
 
@@ -259,7 +259,7 @@
     justify-content: center;
     align-items: center;
     width: 100%;
-    height: 15rem;
+    height: auto;
     padding: 1.5rem 2rem;
     position: relative;
   }
@@ -279,8 +279,8 @@
 .c-hamburger {
   @include mq(hamburger) {
     position: absolute;
-    right: 2rem;
-    top: 50%;
+    right: 0rem;
+    top: 22%;
     transform: translateY(-50%);
   }
 }
@@ -290,7 +290,7 @@
   display: block;
 }
 
-@include mq(hamburger){
+@include mq(hamburger) {
   .u-sp-none {
     display: none;
   }

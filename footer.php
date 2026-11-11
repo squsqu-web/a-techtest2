@@ -19,9 +19,9 @@
       </h2>
       <!-- pc -->
       <nav class="footer__nav">
-        <ul class="footer__nav-list inview">
+        <!-- <ul class="footer__nav-list inview">
           <li class="footer__nav-item">
-            <a href="<?php echo home_url('/about/'); ?>" class="footer__nav-link top-footer">わたしたちのこと</a>
+            <a href="<?php echo home_url('/about/'); ?>" class="footer__nav-link top-footer">私たちのこと</a>
           </li>
           <li class="footer__nav-item">
             <a href="<?php echo home_url('/introduction/'); ?>" class="footer__nav-link">各園のご紹介</a>
@@ -44,12 +44,43 @@
           <li class="footer__nav-item">
             <a href="<?php echo home_url('/privacy-policy/'); ?>" class="footer__nav-link">プライバシーポリシー</a>
           </li>
+        </ul> -->
+
+        <ul class="footer__nav-list inview">
+          <li class="footer__nav-item">
+            <a href="<?php echo home_url('/about/'); ?>" class="footer__nav-link top-footer">私たちのこと</a>
+          </li>
+          <li class="footer__nav-item">
+            <a href="<?php echo home_url('/introduction/'); ?>" class="footer__nav-link">各園のご紹介</a>
+          </li>
+          <li class="footer__nav-item">
+            <a href="<?php echo home_url('/letter/'); ?>" class="footer__nav-link">こもれびだより</a>
+          </li>
+          <li class="footer__nav-item">
+            <a href="<?php echo home_url('/recruit/'); ?>" class="footer__nav-link">採用情報</a>
+          </li>
+          <li class="footer__nav-item">
+            <a href="<?php echo home_url('/info/'); ?>" class="footer__nav-link">お知らせ</a>
+          </li>
+          <li class="footer__nav-item">
+            <a href="<?php echo home_url('/contact/'); ?>" class="footer__nav-link">お問い合わせ</a>
+          </li>
+        </ul>
+
+        <ul class="footer__nav-list footer__nav-list-under inview">
+          <li class="footer__nav-item">
+            <a href="<?php echo home_url('/sitemap/'); ?>" class="footer__nav-link">サイトマップ</a>
+          </li>
+          <li class="footer__nav-item">
+            <a href="<?php echo home_url('/privacy-policy/'); ?>" class="footer__nav-link">プライバシーポリシー</a>
+          </li>
         </ul>
       </nav>
 
+
       <div class="footer__copyright">
         <p class="footer__copyright-text inview">
-          &copy; 桜のこもれびキッズランド All Rights Reserved.
+          &copy;桜のこもれびキッズランド All Rights Reserved.
         </p>
       </div>
     </section>

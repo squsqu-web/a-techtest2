@@ -168,7 +168,7 @@
   &__list {
     display: grid;
     grid-template-columns: repeat(3, 30rem);
-    gap: 2rem;
+    gap: 3rem;
     margin: 0 0 3.3rem;
 
     @include mq(lg) {
@@ -323,12 +323,12 @@
   &__sidebar {
     width: 32.8rem;
     border-left: 1px solid v.$color-main;
-    padding: 1rem 0 0 3.4rem;
+    padding: 1rem 0 0 2rem;
 
     @include mq(lg) {
       width: 100%;
       border-left: none;
-      padding: 1.2rem;
+      padding: 1.2rem 1.5rem;
       margin-top: 3rem;
       border-top: 1px solid v.$color-main;
     }
@@ -364,9 +364,23 @@
     line-height: 1.5;
     font-weight: v.$Regular;
 
-    border-left: 4px solid v.$color-text;
-    margin-bottom: 1rem;
+    position: relative;
     padding-left: 1rem;
+    margin-bottom: 1rem;
+
+    // 左側のピンクの棒
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+
+      width: .4rem;
+      height: 2.1rem;
+      background-color: v.$color-main-5;
+      border-radius: .2rem;
+    }
 
     @include mq(lg) {
       font-size: 1.4rem;
@@ -383,6 +397,10 @@
     display: flex;
     flex-wrap: wrap;
     gap: 1.8rem;
+
+    @include mq(lg) {
+      margin-bottom: 0;
+    }
   }
 
 

@@ -195,7 +195,7 @@
 <!-- 採用情報セクション -->
 <section class="p-recruit">
   <div class="p-recruit__inner">
-    <div class="p-recruit__inner-wrap">
+    <div class="p-recruit__inner-wrap p-recruit-introduction__inner-wrap">
       <div class="p-recruit__icon-wrap inview">
         <img
           src="<?php echo get_template_directory_uri(); ?>/img/svg/recruit.svg"

@@ -57,13 +57,13 @@
 
     @include mq(lg) {
       flex-direction: column;
-      gap: 1.6rem;
+      gap: 1rem;
       margin-bottom: 1.6rem;
     }
   }
 
   &__label p {
-    width: 30rem;
+    width: 33rem;
     flex-shrink: 0;
 
     font-size: 1.6rem;
@@ -74,13 +74,12 @@
 
     display: flex;
     align-items: center;
-    gap: 1.2rem;
+    gap: .5rem;
     // padding-top: 0.8rem;
 
     @include mq(lg) {
       width: 100%;
       padding: .2rem 0;
-      gap: 1.2rem;
     }
   }
 
@@ -296,7 +295,7 @@
   &__address-group {
     display: flex;
     flex-direction: column;
-    gap: 1.2rem;
+    gap: .8rem;
   }
 
   &__address-row p {
@@ -325,7 +324,7 @@
     align-items: center;
     justify-content: center;
     gap: 1.2rem;
-    margin: 3.6rem 0 6.4rem;
+    margin: 0rem 0 4rem;
 
     @include mq(lg) {
       flex-direction: column;
@@ -390,7 +389,7 @@
     letter-spacing: 0.1em;
     line-height: 1;
     font-weight: v.$Regular;
-    padding: 0.4rem 0.8rem;
+    padding: 0.2rem 0.6rem;
     border-radius: .4rem;
 
     @include mq(lg) {}
@@ -408,7 +407,7 @@
       font-family: "Font Awesome 6 Free";
       font-weight: 900;
       position: absolute;
-      right: calc(50% - 12rem + 2rem);
+      right: calc(50% - 15rem + 2rem);
       top: 50%;
       transform: translateY(-50%);
       // right: 3rem;
@@ -419,7 +418,7 @@
 
     @include mq(lg) {
       &::after {
-        right: 2rem;
+        right: 3.5rem;
       }
     }
   }
@@ -450,7 +449,7 @@
     }
 
     @include mq(lg) {
-      width: 100%;
+      // width: 100%;
     }
   }
 }

@@ -41,7 +41,7 @@
 
         <!-- 検索フォームと記事一覧 -->
         <div class="p-letter-archive__content">
-          <section class="p-letter-archive__list">
+          <section class="p-letter-archive__list p-letter-single__list">
 
             <!-- 記事本体 -->
             <article class="letter-contents">
@@ -262,7 +262,7 @@
           ?>
 
               <h5 class="p-letter-archive__archive-year inview">
-                <?php echo esc_html($year); ?>年
+                <?php echo esc_html($year); ?>ねん
               </h5>
 
 
@@ -293,7 +293,7 @@
                               )
                             ); ?>">
 
-                      <?php echo esc_html($month); ?>月
+                      <?php echo esc_html($month); ?>がつ
 
                     </a>
 

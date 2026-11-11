@@ -37,12 +37,12 @@
         )); ?>
       <?php else : ?>
         <img
-          src="<?php echo get_template_directory_uri(); ?>/img/svg/camera.svg"
+          src="<?php echo get_template_directory_uri(); ?>/img/no-image.webp"
           alt=""
-          class="p-introduction-single__icon"
+          class="p-introduction-single__thumbnail"
           loading="lazy"
           data-aos="fade-up"
-          width="72" height="72">
+          width="800" height="450">
       <?php endif; ?>
 
 
@@ -55,21 +55,21 @@
         <?php endif; ?>
 
         <?php
-$introduction_text = get_field('introduction_text');
+        $introduction_text = get_field('introduction_text');
 
-if ($introduction_text) :
-  $paragraphs = preg_split('/\r\n|\r|\n/', trim($introduction_text));
-?>
+        if ($introduction_text) :
+          $paragraphs = preg_split('/\r\n|\r|\n/', trim($introduction_text));
+        ?>
 
-  <div class="p-introduction-single__text inview">
-    <?php foreach ($paragraphs as $paragraph) : ?>
-      <?php if (trim($paragraph) !== '') : ?>
-        <p><?php echo esc_html(trim($paragraph)); ?></p>
-      <?php endif; ?>
-    <?php endforeach; ?>
-  </div>
+          <div class="p-introduction-single__text inview">
+            <?php foreach ($paragraphs as $paragraph) : ?>
+              <?php if (trim($paragraph) !== '') : ?>
+                <p><?php echo esc_html(trim($paragraph)); ?></p>
+              <?php endif; ?>
+            <?php endforeach; ?>
+          </div>
 
-<?php endif; ?>
+        <?php endif; ?>
       </div>
 
     </div>
@@ -318,7 +318,7 @@ if ($introduction_text) :
           <div class="p-introduction-single-overview__row">
             <dt class="p-introduction-single-overview__term inview">開園日</dt>
 
-            <dd class="p-introduction-single-overview__desc inview">
+            <dd class="p-introduction-single-overview__desc inview p-introduction-single-overview__desc-day">
 
               <table class="p-introduction-single-overview__table p-introduction-single-overview__table--week">
 
@@ -730,7 +730,7 @@ if ($introduction_text) :
                     <time
                       class="p-introduction-single-letter__date"
                       datetime="<?php echo esc_attr(get_the_date('Y-m-d')); ?>">
-                      <?php echo esc_html(get_the_date('Y.m.d')); ?>
+                      <?php echo get_the_date('Y'); ?>ねん<?php echo get_the_date('n'); ?>がつ<?php echo get_the_date('j'); ?>にち
                     </time>
 
                   </div>
