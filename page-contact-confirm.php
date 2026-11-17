@@ -11,7 +11,7 @@
 <!-- フォーム確認画面 -->
 <section class="p-contact__contact">
   <div class="p-contact__contact-container">
-    <div class="p-contact__contact-inner">
+    <div class="p-contact__contact-inner p-contact__contact-inner--confirm">
       <?php the_content(); ?>
     </div>
   </div>

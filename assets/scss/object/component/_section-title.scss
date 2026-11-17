@@ -11,13 +11,17 @@
   }
 
   &__title {
-    @include flex;
+    // @include flex;
+    display: flex;
+    // justify-content: center;
+    align-items: center;
+    padding: 4rem 0 0;
     flex-direction: column;
 
     width: 100%;
     max-width: 1080px;
     height: 16rem;
-    margin: 0 auto 1.2rem;
+    margin: 0 auto 1rem;
 
     background-image: url("../../img/page-heading.png");
     background-size: cover;
@@ -26,6 +30,7 @@
     @include mq(lg) {
       width: 92%;
       height: 12rem;
+      padding: 3.5rem 0 0;
       background-image: url("../../img/page-heading-sp.png");
     }
   }
@@ -36,11 +41,11 @@
     color: v.$color-main;
     font-family: v.$font-sub;
     font-weight: v.$Regular;
-    margin-bottom: 1.6rem;
+    margin-bottom: 1rem;
 
     @include mq(lg) {
       font-size: 2rem;
-      margin-bottom: 1.2rem;
+      margin-bottom: .7rem;
     }
   }
 

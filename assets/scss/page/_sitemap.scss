@@ -49,8 +49,8 @@
       height: 7.2rem;
 
       @include mq(lg) {
-        width: 5.3rem;
-        height: 5.3rem;
+        width: 4.7rem;
+        height: 4.7rem;
       }
 
     }
@@ -153,3 +153,180 @@
     color: v.$color-main;
     font-weight: bold;
   }
+
+
+
+
+  /* 白背景の角丸カード */
+  .c-sitemap-card {
+    background-color: v.$color-white;
+    border-radius: 4rem;
+    padding: 6.4rem 14rem;
+
+    @include mq(lg) {
+      padding: 3.2rem 2.25rem;
+    }
+  }
+
+  /* サイトマップリスト */
+  .c-sitemap-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, 36rem);
+    grid-template-rows: repeat(5, 3.6rem);
+    grid-auto-flow: column;
+    justify-content: space-between;
+    column-gap: 8rem;
+
+    // PCの並び順
+    li:nth-child(1) {
+      order: 1;
+    }
+
+    li:nth-child(2) {
+      order: 2;
+    }
+
+    li:nth-child(3) {
+      order: 3;
+    }
+
+    li:nth-child(5) {
+      order: 4;
+    }
+
+    li:nth-child(4) {
+      order: 5;
+    }
+
+    li:nth-child(6) {
+      order: 6;
+    }
+
+    li:nth-child(7) {
+      order: 7;
+    }
+
+    li:nth-child(8) {
+      order: 8;
+    }
+
+    li:nth-child(9) {
+      order: 9;
+    }
+
+    @include mq(lg) {
+      grid-template-columns: 1fr;
+      grid-template-rows: none;
+      grid-auto-flow: row;
+
+      // SPの並び順に戻す
+      li:nth-child(n) {
+        order: 0;
+      }
+    }
+  }
+
+  .c-sitemap-list li {
+    background-image: repeating-linear-gradient(to right,
+        v.$color-main 0,
+        v.$color-main 2.4px,
+        transparent 2.4px,
+        transparent 12.4px);
+    background-position: bottom;
+    background-repeat: repeat-x;
+    background-size: auto 2.4px;
+  }
+
+  .c-sitemap-list a {
+    display: flex;
+    align-items: center;
+    height: 3.6rem;
+    color: v.$color-main;
+    text-decoration: none;
+    font-size: 2rem;
+    letter-spacing: 0.1em;
+    line-height: 1.5;
+    font-weight: v.$Regular;
+    transition: opacity 0.3s;
+    padding: 0 1.2rem;
+
+    @include mq(lg) {
+      font-size: 1.6rem;
+      height: 3.2rem;
+    }
+  }
+
+  .c-sitemap-list a:hover {
+    opacity: 0.7;
+  }
+
+  /* 左側のドット */
+  .c-sitemap-list .dot {
+    display: inline-block;
+    width: 1.2rem;
+    height: 1.2rem;
+    background-color: v.$color-main-6;
+    border-radius: 50%;
+    margin-right: .9rem;
+    flex-shrink: 0;
+  }
+
+  /* 右側の矢印 */
+  .c-sitemap-list .arrow {
+    margin-left: auto;
+    color: v.$color-main;
+    font-weight: bold;
+  }
+
+
+  // 破線の形状調整
+  /* リストの各項目（liに下線をつける場合） */
+  .c-sitemap-list li {
+    /* 
+      repeating-linear-gradient を使う場合、
+      Figmaの「破線(2, 4)」に近づけるなら以下のように調整します
+    */
+    background-image: repeating-linear-gradient(to right,
+        v.$color-main 0,
+        v.$color-main 2px,
+        transparent 2px,
+        transparent 6px);
+    background-position: bottom;
+    background-repeat: repeat-x;
+    background-size: auto 1px; // 線の太さを1pxにする場合
+  }
+
+  /* もしくは、シンプルなCSSのborder-bottomを使う場合（おすすめ） */
+  /*
+  .c-sitemap-list li {
+    border-bottom: 1px dashed v.$color-main; 
+  }
+  */
+
+  .c-sitemap-list a {
+    display: flex;
+    align-items: center;
+    /* 高さを固定せず、上下パディングで調整するとFigmaと同じ構造になります */
+    padding: 0.4rem 1.2rem; // 上下4px、左右12px
+    color: v.$color-main;
+    text-decoration: none;
+    font-size: 2rem;
+    letter-spacing: 0.1em;
+    line-height: 1.5;
+    font-weight: v.$Regular;
+    transition: opacity 0.3s;
+
+    @include mq(lg) {
+      font-size: 1.6rem;
+    }
+  }
+
+  .c-sitemap-list a:hover {
+    opacity: 0.7;
+  }
+
+  // 破線の形状調整ここまで

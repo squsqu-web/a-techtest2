@@ -42,7 +42,7 @@
     height: 10.8rem;
     background-color: v.$color-main-3;
     @include flex;
-    margin: 0 auto 1rem;
+    margin: 0 auto .8rem;
     border-radius: 50%;
 
     @include mq(lg) {

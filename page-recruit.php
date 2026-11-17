@@ -95,7 +95,7 @@
             <span>自由な風土</span>
           </h3>
 
-          <p class="p-recruit-page__motto-text">
+          <p class="p-recruit-page__motto-text p-recruit-page__motto-text-middle">
             保育者が思い思いの先進的な保育を実践できる、自由度の高さが桜のこもれびの特長。古い慣習にとらわれることなく誰もが意見を発信できる、風通しの良い園づくりを行っています。<br>
             園を創るのは保育者一人ひとりの個性。<br>
             楽しく仲間と助け合いながらアイデアを実現できる風土を大事にしています。<br>
@@ -165,15 +165,15 @@
 
           <div class="p-recruit-page__req-item inview">
             <dt class="p-recruit-page__req-term">勤務地</dt>
-            <dd class="p-recruit-page__req-desc">
+            <dd class="p-recruit-page__req-desc req-desc-p12">
               桜のこもれびキッズランドの各園のいずれか<br>
-              <span class="p-recruit-page__req-note">※ご希望の勤務地やお住まいの住所から近い園を優先的にご案内します。</span>
+              <span class="p-recruit-page__req-note">※ご希望の勤務地やお住まいの住所から<br class="sp_only">近い園を優先的にご案内します。</span>
             </dd>
           </div>
 
           <div class="p-recruit-page__req-item inview">
             <dt class="p-recruit-page__req-term">勤務時間</dt>
-            <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-fs16">
+            <dd class="p-recruit-page__req-desc req-desc-p15 p-recruit-page__req-desc-fs16">
               7:00～18:30のシフト制（延長時間あり）<br>
               9h拘束、実働8時間<br>
               出勤する時間と曜日で基本給が変わります
@@ -191,9 +191,9 @@
           <div class="p-recruit-page__req-item inview">
             <dt class="p-recruit-page__req-term">処遇</dt>
             <dd class="p-recruit-page__req-desc">
-              月給 20万～25万（各種手当含む）<br>
-              時給制 1120円～1450円（勤務時間・勤務曜日は相談可）<br>
-              勤務シフトは常勤・非常勤併せて100パターン以上あります。あなたの希望に合う勤務時間を選んで働けます。
+              月給&nbsp;&nbsp;20万～25万（各種手当含む）<br>
+              時給制&nbsp;&nbsp;1120円～1450円&nbsp;（勤務<br class="sp_only">時間・勤務曜日は相談可）<br>
+              勤務シフトは常勤・非常勤併せて100パターン以上あります。あなたの希望に合う勤務時間<br class="pc_only">を選んで働けます。
             </dd>
           </div>
 
@@ -205,16 +205,16 @@
             </dd>
           </div>
 
-          <div class="p-recruit-page__req-item inview">
+          <div class="p-recruit-page__req-item inview p-recruit-page__req-item-gap">
             <dt class="p-recruit-page__req-term">休日</dt>
-            <dd class="p-recruit-page__req-desc">
+            <dd class="p-recruit-page__req-desc ">
               土日祝日<br>
               または<br>
               月間10日を選べます。
             </dd>
           </div>
 
-          <div class="p-recruit-page__req-item inview p-recruit-page__req-item-big-pb">
+          <div class="p-recruit-page__req-item inview p-recruit-page__req-item-big-pb no-pd-SP">
             <dt class="p-recruit-page__req-term">保険</dt>
             <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-fs16">
               厚生年金・健康保険・雇用保険・労災保険 完備

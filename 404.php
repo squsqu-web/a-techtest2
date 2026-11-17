@@ -33,14 +33,17 @@
     </p>
 
     <ul class="inview">
-      <li>URLが変更された</li>
-      <li>ページが存在しない</li>
+      <li>・URLが変更された</li>
+      <li>・ページが存在しない</li>
     </ul>
 
-    <p class="inview">恐れ入りますが、以下のリンクからお探しのページにお入りください。</p>
+    <p class="inview">
+      恐れ入りますが、以下のリンクからお探しのページにお入りください。
+    </p>
 
   </div>
 </section>
+
 
 <!-- サイトマップセクション -->
 <section class="p-sitemap">
@@ -55,77 +58,73 @@
         loading="lazy">
     </div>
 
-
     <!-- サイトマップリスト -->
     <div class="l-sitemap">
       <div class="c-sitemap-card">
 
-        <div class="c-sitemap-col">
-          <ul class="c-sitemap-list inview">
-            <li>
-              <a href="<?php echo esc_url(home_url('/')); ?>">
-                <span class="dot"></span>TOP<span class="arrow">&gt;</span>
-              </a>
-            </li>
+        <ul class="c-sitemap-list inview">
 
-            <li>
-              <a href="<?php echo esc_url(home_url('/about/')); ?>">
-                <span class="dot"></span>わたしたちのこと<span class="arrow">&gt;</span>
-              </a>
-            </li>
+          <li>
+            <a href="<?php echo esc_url(home_url('/')); ?>">
+              <span class="dot"></span>TOP<span class="arrow">&gt;</span>
+            </a>
+          </li>
 
-            <li>
-              <a href="<?php echo esc_url(home_url('/introduction/')); ?>">
-                <span class="dot"></span>各園のご紹介<span class="arrow">&gt;</span>
-              </a>
-            </li>
+          <li>
+            <a href="<?php echo esc_url(home_url('/about/')); ?>">
+              <span class="dot"></span>わたしたちのこと<span class="arrow">&gt;</span>
+            </a>
+          </li>
 
-            <li>
-              <a href="<?php echo esc_url(home_url('/letter/')); ?>">
-                <span class="dot"></span>こもれびだより<span class="arrow">&gt;</span>
-              </a>
-            </li>
+          <li>
+            <a href="<?php echo esc_url(home_url('/introduction/')); ?>">
+              <span class="dot"></span>各園のご紹介<span class="arrow">&gt;</span>
+            </a>
+          </li>
 
-            <li>
-              <a href="<?php echo esc_url(home_url('/info/')); ?>">
-                <span class="dot"></span>お知らせ<span class="arrow">&gt;</span>
-              </a>
-            </li>
-          </ul>
-        </div>
+          <li>
+            <a href="<?php echo esc_url(home_url('/info/')); ?>">
+              <span class="dot"></span>お知らせ<span class="arrow">&gt;</span>
+            </a>
+          </li>
 
-        <div class="c-sitemap-col">
-          <ul class="c-sitemap-list inview">
-            <li>
-              <a href="<?php echo esc_url(home_url('/recruit/')); ?>">
-                <span class="dot"></span>採用情報<span class="arrow">&gt;</span>
-              </a>
-            </li>
+          <li>
+            <a href="<?php echo esc_url(home_url('/letter/')); ?>">
+              <span class="dot"></span>こもれびだより<span class="arrow">&gt;</span>
+            </a>
+          </li>
 
-            <li>
-              <a href="<?php echo esc_url(home_url('/contact/')); ?>">
-                <span class="dot"></span>お問い合わせ<span class="arrow">&gt;</span>
-              </a>
-            </li>
+          <li>
+            <a href="<?php echo esc_url(home_url('/recruit/')); ?>">
+              <span class="dot"></span>採用情報<span class="arrow">&gt;</span>
+            </a>
+          </li>
 
-            <li>
-              <a href="<?php echo esc_url(home_url('/sitemap/')); ?>">
-                <span class="dot"></span>サイトマップ<span class="arrow">&gt;</span>
-              </a>
-            </li>
+          <li>
+            <a href="<?php echo esc_url(home_url('/contact/')); ?>">
+              <span class="dot"></span>お問い合わせ<span class="arrow">&gt;</span>
+            </a>
+          </li>
 
-            <li>
-              <a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">
-                <span class="dot"></span>プライバシーポリシー<span class="arrow">&gt;</span>
-              </a>
-            </li>
-          </ul>
-        </div>
+          <li>
+            <a href="<?php echo esc_url(home_url('/sitemap/')); ?>">
+              <span class="dot"></span>サイトマップ<span class="arrow">&gt;</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">
+              <span class="dot"></span>プライバシーポリシー<span class="arrow">&gt;</span>
+            </a>
+          </li>
+
+        </ul>
 
       </div>
     </div>
 
   </div>
 </section>
+
 
 <?php get_footer(); ?>

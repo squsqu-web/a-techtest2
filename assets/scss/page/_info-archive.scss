@@ -94,7 +94,6 @@
     "badge date"
     "badge title"
     "badge lead";
-  column-gap: 12px; // SP時のバッジとテキストの隙間
   row-gap: 4px;
   align-items: start;
   text-decoration: none;
@@ -110,7 +109,7 @@
       "badge date"
       "title title"
       "lead lead";
-    column-gap: 20px;
+    column-gap: 0;
     row-gap: 8px;
     align-items: center;
   }
@@ -196,6 +195,7 @@
 
     @include mq(lg) {
       font-size: 1.4rem;
+      padding-top: 5rem;
     }
   }
 
@@ -231,11 +231,11 @@
     display: -webkit-box;
     overflow: hidden;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    // 記事タイトルを2行まで表示ここまで
+    -webkit-line-clamp: 1;
 
     @include mq(lg) {
       font-size: 1.4rem;
+      -webkit-line-clamp: 3;
     }
   }
 }

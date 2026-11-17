@@ -32,6 +32,12 @@
       padding: 3.2rem 1.5rem;
     }
   }
+
+  &__contact-inner--confirm {
+    margin: 12rem 0 0;
+
+    @include mq(lg) {}
+  }
 }
 
 // フォームパーツ共通スタイル
@@ -39,26 +45,25 @@
   &__list {
     display: flex;
     flex-direction: column;
+    max-width: 800px;
+    margin: 0 auto;
   }
 
   &__item {
     display: flex;
     align-items: center;
-    margin-bottom: 1.2rem;
+    margin: 0 0 1.6rem;
 
     @include mq(lg) {
       align-items: start;
+      flex-direction: column;
+      gap: 1.3rem;
+      margin: 0;
+      margin-bottom: 1.6rem;
     }
 
     &:first-child {
       padding-top: 0;
-      margin-bottom: 1.6rem;
-    }
-
-    @include mq(lg) {
-      flex-direction: column;
-      gap: 1rem;
-      margin-bottom: 1.6rem;
     }
   }
 
@@ -110,7 +115,8 @@
     height: 4rem;
     border: 1px solid v.$color-main-2;
     border-radius: .4rem;
-    padding: 0 1.6rem;
+    padding: 0;
+    padding-right: 1.6rem;
     font-size: 1.6rem;
     color: v.$color-main-2;
     letter-spacing: 0.1em;
@@ -143,7 +149,7 @@
 
   &__textarea {
     width: 100%;
-    height: 10rem;
+    height: 20rem;
     border: 1px solid v.$color-main-2;
     padding: 1.6rem;
     font-size: 1.6rem;
@@ -237,7 +243,7 @@
     .wpcf7-list-item label {
       display: flex;
       align-items: center;
-      gap: 0.8rem;
+      gap: 1.2rem;
 
       font-size: 1.6rem;
       color: v.$color-main-2;
@@ -258,6 +264,7 @@
       cursor: pointer;
       position: relative;
       flex-shrink: 0;
+      margin: 0;
 
       &:checked {
         border-color: v.$color-main;
@@ -323,7 +330,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 1.2rem;
+    gap: .6rem;
     margin: 0rem 0 4rem;
 
     @include mq(lg) {
@@ -337,7 +344,6 @@
   &__privacy-label {
     display: flex;
     align-items: flex-start;
-    gap: 0.8rem;
 
     font-size: 1.6rem;
     color: v.$color-main-2;
@@ -407,7 +413,7 @@
       font-family: "Font Awesome 6 Free";
       font-weight: 900;
       position: absolute;
-      right: calc(50% - 15rem + 2rem);
+      right: calc(50% - 14rem + 2rem);
       top: 50%;
       transform: translateY(-50%);
       // right: 3rem;
@@ -462,4 +468,19 @@
 
 .wpcf7-spinner {
   display: none;
+}
+
+
+// 採用情報調整
+.wpcf7-list-item label {
+  display: flex;
+  align-items: center;
+
+  @include mq(lg) {}
+}
+
+.p-form__item-recruit_message {
+  margin: 0 0 1.4rem;
+
+  @include mq(lg) {}
 }
