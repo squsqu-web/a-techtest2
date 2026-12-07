@@ -46,7 +46,7 @@
 
     @include mq(lg) {
       font-size: 2rem;
-      margin: 0 auto 1rem;
+      margin: 0 auto 1.6rem;
     }
 
   }
@@ -237,7 +237,7 @@
       flex-direction: column;
       align-items: flex-start;
       gap: 2.4rem;
-      padding: 0 0 2.4rem;
+      padding: 0 0 2.6rem;
     }
 
 
@@ -288,7 +288,7 @@
     @include mq(lg) {
       padding-left: 0;
       font-size: 1.4rem;
-      padding: 0 1.3rem;
+      padding: 0 1.3rem 0 1.5rem;
     }
   }
 
@@ -305,6 +305,7 @@
 
     @include mq(lg) {
       font-size: 1.2rem;
+      line-height: 1.2;
     }
   }
 
@@ -372,7 +373,7 @@
 }
 
 .c-accordion {
-  margin-bottom: 2rem;
+  margin-bottom: 2.2rem;
   width: 100%;
   margin: 0 auto;
 
@@ -393,14 +394,16 @@
         border-bottom: 1px dotted v.$color-black;
 
         @include mq(lg) {
-          left: 3rem;
-          right: 1rem;
+          left: 2rem;
+          right: 2.4rem;
+          bottom: 1.5rem;
         }
       }
     }
 
     @include mq(lg) {
       width: 100%;
+      margin: 0 auto 2.65rem;
     }
   }
 
@@ -413,21 +416,24 @@
     line-height: 1;
     font-weight: v.$Regular;
 
-    padding: 3.2rem 0;
+    padding: 3.1rem 0;
     display: flex;
     align-items: center;
+    gap: 3rem;
     position: relative;
     cursor: pointer;
     text-align: left;
 
     @include mq(lg) {
-      font-size: 1.4rem;
+      font-size: 1.6rem;
       margin-right: 1.2rem;
       font-weight: 400;
       text-align: left;
       height: auto;
       display: flex;
       align-items: baseline;
+      gap: 3rem;
+      line-height: 1.5;
     }
 
     &::before {
@@ -435,13 +441,9 @@
       text-transform: uppercase;
       font-size: 1.8rem;
       letter-spacing: 0.04em;
-      margin-right: 2rem;
 
       @include mq(lg) {
         font-weight: 400;
-        padding-left: 1%;
-        margin-right: 3.2rem;
-        margin-left: -1%;
       }
     }
   }
@@ -458,12 +460,12 @@
 
     display: flex;
     align-items: flex-start;
+    gap: 3rem;
     cursor: pointer;
-    padding: 0 0 2%;
+    padding: 2.4rem 0 3rem;
 
     @include mq(lg) {
       font-size: 1.4rem;
-      margin-right: 1.2rem;
       font-weight: 400;
       line-height: calc(21 / 14);
     }
@@ -473,11 +475,8 @@
       font-size: 1.8rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      margin-right: 2rem;
 
       @include mq(lg) {
-        margin-right: 1.5rem;
-        margin-left: 0.2rem;
         font-weight: 400;
       }
     }
@@ -487,39 +486,52 @@
 .accordion-icon {
   position: absolute;
   top: 50%;
-  right: 3rem;
-  font-size: 1.2rem;
+  transform: translate(-50%, -50%);
+  right: 2.3rem;
+  font-size: 1.4rem;
   color: v.$color-main-5;
 
   @include mq(lg) {
-    top: 40%;
-    right: 3%;
+    top: 56%;
+    right: 4%;
     font-size: 1.4rem;
   }
 }
 
+.accordion-icon-item {
+  @include mq(lg) {
+    top: 51%;
+    right: 6.5%;
+  }
+}
+
 .accordion-header {
-  padding-left: 3.2rem;
+  padding-left: 3rem;
   padding-right: 5.5rem;
 
   @include mq(lg) {
-    padding: 2rem 3.2rem;
-    // padding: 2rem 5.6rem 3.2rem 7.3rem;
+    padding: 2.8rem 2.2rem;
+    padding-right: 3.6rem;
+  }
+}
+
+.accordion-header-item {
+  @include mq(lg) {
+    padding: 2.8rem 6rem 3.1rem 3rem;
   }
 }
 
 .c-accordion__answer {
-  padding-left: 2.2rem;
-  padding-right: 5.5rem;
+  padding-left: 2.85rem;
+  padding-right: 3.2rem;
 
   @include mq(lg) {
-    padding: 0em 1.8em 1.2em 0.8em;
+    padding: 1.8rem 3rem 2.5rem 2.2rem;
   }
 }
 
 .accordion-content p {
   padding: 0;
-  width: 90%;
 
   @include mq(lg) {}
 }
@@ -540,6 +552,7 @@
 .p-recruit-page__req-item-gap {
   @include mq(lg) {
     gap: 3.5rem;
+    padding: 0 0 3.5rem;
   }
 }
 
@@ -553,5 +566,47 @@
 .no-pd-SP {
   @include mq(lg) {
     padding: 0;
+  }
+}
+
+.requirements-title {
+  @include mq(lg) {
+    margin: 0 0 1rem;
+  }
+}
+
+.work-place {
+  @include mq(lg) {
+    padding: 0 0 2rem;
+  }
+}
+
+.work-time {
+  @include mq(lg) {
+    padding: 0 0rem 0 1.5rem;
+  }
+}
+
+.qualifications-note {
+  @include mq(lg) {
+    font-size: 1.4rem;
+  }
+}
+
+.insurance-term {
+  @include mq(lg) {
+    padding: 0 0rem 3rem 1.2rem;
+  }
+}
+
+.pay-raise {
+  @include mq(lg) {
+    padding: 0 0 2rem;
+  }
+}
+
+.other-item {
+  @include mq(lg) {
+    gap: 1.4rem;
   }
 }

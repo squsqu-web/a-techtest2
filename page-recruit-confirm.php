@@ -11,7 +11,7 @@
 <!-- フォーム確認画面 -->
 <section class="p-recruit-page__contact">
   <div class="p-recruit-page__contact-container">
-    <div class="p-recruit-page__contact-inner">
+    <div class="p-recruit-page__contact-inner recruit-confirm-inner">
       <?php the_content(); ?>
     </div>
   </div>

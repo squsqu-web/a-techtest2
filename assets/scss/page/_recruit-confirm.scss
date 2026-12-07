@@ -73,3 +73,31 @@
     }
   }
 }
+
+
+
+
+.recruit-confirm-inner {
+  @include mq(lg) {
+    padding: 6.2rem 1.5rem;
+  }
+}
+
+.p-form__list-recruit_confirm .p-form__item {
+  @include mq(lg) {
+    gap: .55rem;
+    margin-bottom: 1.4rem;
+  }
+}
+
+.confirm_birthday {
+  @include mq(lg) {
+    gap: 0.6rem;
+  }
+}
+
+.address-text{
+    @include mq(lg) {
+    gap: 0.4rem;
+  }
+}

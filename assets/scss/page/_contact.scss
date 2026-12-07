@@ -147,7 +147,7 @@
 }
 
 .contact-confirm-btn {
-  margin: 4.8rem 0 0;
+  margin: 3.2rem 0 0;
 }
 
 .p-form__privacy-contact {
@@ -163,5 +163,56 @@
 
   .p-form__privacy-text {
     line-height: 1.5;
+  }
+}
+
+.p-form__item-input {
+  gap: 3.2rem;
+
+  @include mq(lg) {
+    gap: 0;
+  }
+}
+
+.address-row-input p {
+  gap: .5rem;
+
+  @include mq(lg) {
+    gap: 0;
+    line-height: .8;
+  }
+}
+
+.p-form__item-input:last-child {
+  margin: 0 0 .5rem;
+
+  @include mq(lg) {
+    margin: 0;
+  }
+}
+
+.p-form__item-name {
+  @include mq(lg) {
+    gap: .6rem;
+    margin-bottom: 1.2rem;
+  }
+}
+
+.p-form__item-age {
+  @include mq(lg) {
+    gap: 1.1rem;
+  }
+}
+
+.p-form__item-tel {
+  @include mq(lg) {
+    gap: 1rem;
+    margin-bottom: 1.3rem;
+  }
+}
+
+.p-form__item-textarea {
+  @include mq(lg) {
+    gap: 0rem;
   }
 }

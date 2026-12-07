@@ -7,11 +7,13 @@
     font-size: 1.6rem;
     color: v.$color-main;
     line-height: 1.8;
-    padding-top: 0.8rem;
+    padding: 0 0 0 3.2rem;
 
     @include mq(lg) {
       font-size: 1.4rem;
-      padding-top: 0;
+      display: flex;
+      flex-direction: column;
+      padding: 0;
     }
   }
 }
@@ -34,7 +36,7 @@
   }
 
   @include mq(lg) {
-    padding: 4.8rem 2rem;
+    padding: 4.6rem 1.5rem;
   }
 }
 
@@ -55,4 +57,80 @@
   letter-spacing: 0.1em;
   line-height: 1.5;
   font-weight: v.$Regular;
+}
+
+.address-group-info {
+  padding-right: 9rem;
+
+  @include mq(lg) {
+    padding: 0;
+  }
+}
+
+.address-group-lastInfo {
+  padding-right: 5.5rem;
+
+  @include mq(lg) {
+    padding: 0;
+  }
+}
+
+.p-form__list-recruit_confirm {
+  margin: 0 auto 3.6rem;
+
+  @include mq(lg) {}
+}
+
+.p-form__item-child_age {
+  @include mq(lg) {
+    gap: 1rem;
+    margin-bottom: 1.6rem;
+  }
+}
+
+.p-form__item-address-group {
+  @include mq(lg) {
+    gap: 1rem;
+  }
+}
+
+.p-form__list-recruit_confirm .p-form--confirm__item {
+  @include mq(lg) {
+    gap: 0rem;
+  }
+}
+
+.p-form__list-recruit_confirm .p-form__confirm-text {
+  @include mq(lg) {
+    font-size: 1.6rem;
+  }
+}
+
+
+.p-form--confirm .p-form__list-contact {
+  @include mq(lg) {
+    gap: 0;
+  }
+}
+
+.p-form__list-contact .p-form--confirm__item {
+  @include mq(lg) {
+    margin-bottom: 1rem;
+  }
+}
+
+.p-form__list-contact .p-form__item-contact {
+  @include mq(lg) {
+    gap: 1rem;
+  }
+}
+
+.p-form--confirm .p-form__item-contact .p-form__confirm-text {
+  @include mq(lg) {
+    margin-bottom: 0;
+  }
+}
+
+.p-form__address-group-contact{
+  gap: 0;
 }

@@ -29,11 +29,11 @@
     border-radius: 2rem;
 
     @include mq(lg) {
-      padding: 3.2rem 1.5rem;
+      padding: 4.6rem 1.5rem;
     }
   }
 
-  &__contact-inner--confirm {
+  &__contact-inner-confirm {
     margin: 12rem 0 0;
 
     @include mq(lg) {}
@@ -57,9 +57,9 @@
     @include mq(lg) {
       align-items: start;
       flex-direction: column;
-      gap: 1.3rem;
+      gap: .2rem;
       margin: 0;
-      margin-bottom: 1.6rem;
+      margin-bottom: 1.1rem;
     }
 
     &:first-child {
@@ -68,7 +68,7 @@
   }
 
   &__label p {
-    width: 33rem;
+    width: 30rem;
     flex-shrink: 0;
 
     font-size: 1.6rem;
@@ -115,8 +115,7 @@
     height: 4rem;
     border: 1px solid v.$color-main-2;
     border-radius: .4rem;
-    padding: 0;
-    padding-right: 1.6rem;
+    padding: 0 1.6rem;
     font-size: 1.6rem;
     color: v.$color-main-2;
     letter-spacing: 0.1em;
@@ -295,6 +294,10 @@
         flex-direction: row;
         flex-wrap: wrap;
         gap: 2.4rem;
+
+        @include mq(lg) {
+          gap: .9rem;
+        }
       }
     }
   }
@@ -309,6 +312,10 @@
     display: flex;
     align-items: center;
     gap: 1rem;
+
+    @include mq(lg) {
+      gap: .5rem;
+    }
 
     .wpcf7-form-control-wrap {
       flex: 1;
@@ -337,7 +344,7 @@
       flex-direction: column;
       align-items: flex-start;
       gap: 0.8rem;
-      margin: 0 0 4.8rem;
+      margin: 0 0 4.7rem;
     }
   }
 
@@ -372,6 +379,10 @@
       position: relative;
       flex-shrink: 0;
 
+      @include mq(lg) {
+        margin: 0;
+      }
+
       &:checked {
         background-color: v.$color-main;
 
@@ -395,7 +406,7 @@
     letter-spacing: 0.1em;
     line-height: 1;
     font-weight: v.$Regular;
-    padding: 0.2rem 0.6rem;
+    padding: 0.4rem 0.8rem;
     border-radius: .4rem;
 
     @include mq(lg) {}
@@ -413,7 +424,7 @@
       font-family: "Font Awesome 6 Free";
       font-weight: 900;
       position: absolute;
-      right: calc(50% - 14rem + 2rem);
+      right: calc(50% - 14.5rem + 2rem);
       top: 50%;
       transform: translateY(-50%);
       // right: 3rem;
@@ -462,7 +473,14 @@
 
 .badge-privacy {
   @include mq(lg) {
-    margin-left: 6.5rem;
+    margin-left: 6.7rem;
+    margin-top: 1rem;
+  }
+}
+
+.badge-privacy-wrap p {
+  @include mq(lg) {
+    gap: 0;
   }
 }
 
@@ -476,11 +494,129 @@
   display: flex;
   align-items: center;
 
-  @include mq(lg) {}
+  @include mq(lg) {
+    gap: 1rem;
+  }
 }
+
 
 .p-form__item-recruit_message {
   margin: 0 0 1.4rem;
 
   @include mq(lg) {}
 }
+
+.graduate-item {
+  @include mq(lg) {
+    margin-bottom: 1.3rem;
+  }
+}
+
+.name-item {
+  @include mq(lg) {
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tel-item {
+  @include mq(lg) {
+    margin-bottom: 1.6rem;
+  }
+}
+
+.address-item {
+  @include mq(lg) {
+    margin-bottom: 1.6rem;
+  }
+}
+
+.mail-item {
+  @include mq(lg) {
+    margin-bottom: 1.3rem;
+  }
+}
+
+.school-item {
+  @include mq(lg) {
+    margin-bottom: 1.6rem;
+  }
+}
+
+.subject-item {
+  @include mq(lg) {
+    margin-bottom: 1.6rem;
+  }
+}
+
+.kind-item {
+  @include mq(lg) {
+    margin-bottom: 1.5rem;
+  }
+}
+
+.area-item {
+  @include mq(lg) {
+    margin-bottom: 1.6rem;
+  }
+}
+
+.address-item {
+  @include mq(lg) {
+    gap: .7;
+  }
+}
+
+
+
+// 確認画面の住所
+// .p-form__address-group {
+
+//   .address-text {
+//     display: flex;
+//     align-items: center;
+//     gap: 1rem;
+//     margin: 0;
+//   }
+
+//   .address-group-info {
+//     width: 9rem;
+//     flex-shrink: 0;
+//   }
+
+//   @include mq(lg) {
+//     gap: 0.8rem;
+
+//     .address-text {
+//       align-items: flex-start;
+//       gap: 0.5rem;
+//     }
+
+//     .address-group-info {
+//       width: 11rem;
+//     }
+//   }
+// }
+
+
+// 住所
+// .p-form--confirm {
+//   .p-form__address-group {
+//     display: flex;
+//     flex-direction: column;
+//     gap: 0.4rem;
+
+//     .address-text {
+//       display: flex;
+//       flex-direction: column;
+//       justify-content: flex-start;
+//       align-items: flex-start;
+//       gap: 0.4rem;
+//       margin: 0;
+//     }
+
+//     .address-group-info {
+//       width: auto;
+//       padding: 0;
+//     }
+//   }
+// }

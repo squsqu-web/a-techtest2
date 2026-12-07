@@ -24,10 +24,10 @@
 
 
     <!-- 卒業予定年月 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview graduate-item">
       <dt class="p-form__label">
         <span>卒業予定年月</span>
-        <span class="p-form__badge is-optional">任意</span>
+        <span class="p-form__badge is-required">任意</span>
       </dt>
 
       <dd class="p-form__input">
@@ -42,7 +42,7 @@
 
 
     <!-- お名前 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview name-item">
       <dt class="p-form__label">
         <span>お名前</span>
         <span class="p-form__badge is-required">必須</span>
@@ -53,7 +53,7 @@
 
 
     <!-- ふりがな -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview name-item">
       <dt class="p-form__label">
         <span>ふりがな</span>
         <span class="p-form__badge is-required">必須</span>
@@ -64,7 +64,7 @@
 
 
     <!-- 生年月日 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview name-item">
       <dt class="p-form__label">
         <span>生年月日</span>
         <span class="p-form__badge is-required">必須</span>
@@ -75,7 +75,7 @@
 
 
     <!-- 性別 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview name-item">
       <dt class="p-form__label">
         <span>性別</span>
         <span class="p-form__badge is-optional">任意</span>
@@ -93,7 +93,7 @@
 
 
     <!-- ご住所 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview address-item">
       <dt class="p-form__label">
         <span>ご住所</span>
         <span class="p-form__badge is-required">必須</span>
@@ -173,7 +173,7 @@
 
 
     <!-- 電話番号 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview tel-item">
       <dt class="p-form__label">
         <span>電話番号</span>
         <span class="p-form__badge is-required">必須</span>
@@ -184,7 +184,7 @@
 
 
     <!-- メールアドレス -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview mail-item">
       <dt class="p-form__label">
         <span>メールアドレス</span>
         <span class="p-form__badge is-required">必須</span>
@@ -195,7 +195,7 @@
 
 
     <!-- 学校名 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview school-item">
       <dt class="p-form__label">
         <span>学校名</span>
         <span class="p-form__badge is-optional">任意</span>
@@ -206,7 +206,7 @@
 
 
     <!-- 学科名 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview subject-item">
       <dt class="p-form__label">
         <span>学科名</span>
         <span class="p-form__badge is-optional">任意</span>
@@ -217,7 +217,7 @@
 
 
     <!-- 希望職種 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview kind-item">
       <dt class="p-form__label">
         <span>希望職種</span>
         <span class="p-form__badge is-required">必須</span>
@@ -237,7 +237,7 @@
 
 
     <!-- 希望雇用形態 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview kind-item">
       <dt class="p-form__label">
         <span>希望雇用形態</span>
         <span class="p-form__badge is-required">必須</span>
@@ -255,7 +255,7 @@
 
 
     <!-- 希望就業エリア -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview area-item">
       <dt class="p-form__label">
         <span>希望就業エリア</span>
         <span class="p-form__badge is-required">必須</span>
@@ -279,12 +279,11 @@
 
 
   <!-- プライバシーポリシー同意 -->
-  <div class="p-form__privacy inview recruit_consent">
-    <label class="p-form__privacy-label">
+  <div class="p-form__privacy inview recruit_consent badge-privacy-wrap">
+    <label class="p-form__privacy-label recruit_consent-treat">
       [acceptance recruit_privacy_consent]
       <span class="p-form__privacy-text">
-        利用規約と個人情報の取り扱いについて<br class="sp_only">
-        同意する
+        利用規約と個人情報の取り扱いについて同意する
       </span>
       [/acceptance]
     </label>

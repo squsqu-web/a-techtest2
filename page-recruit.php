@@ -154,7 +154,7 @@
     </div>
 
     <div class="p-recruit-page__heading">
-      <h2 class="p-recruit-page__title inview">募集要項</h2>
+      <h2 class="p-recruit-page__title requirements-title inview">募集要項</h2>
       <p class="p-recruit-page__subtitle inview">Requirements</p>
     </div>
 
@@ -163,9 +163,9 @@
       <div class="p-recruit-page__requirements-table__inner">
         <dl class="p-recruit-page__req-list">
 
-          <div class="p-recruit-page__req-item inview">
+          <div class="p-recruit-page__req-item inview work-place">
             <dt class="p-recruit-page__req-term">勤務地</dt>
-            <dd class="p-recruit-page__req-desc req-desc-p12">
+            <dd class="p-recruit-page__req-desc">
               桜のこもれびキッズランドの各園のいずれか<br>
               <span class="p-recruit-page__req-note">※ご希望の勤務地やお住まいの住所から<br class="sp_only">近い園を優先的にご案内します。</span>
             </dd>
@@ -173,7 +173,7 @@
 
           <div class="p-recruit-page__req-item inview">
             <dt class="p-recruit-page__req-term">勤務時間</dt>
-            <dd class="p-recruit-page__req-desc req-desc-p15 p-recruit-page__req-desc-fs16">
+            <dd class="p-recruit-page__req-desc work-time p-recruit-page__req-desc-fs16">
               7:00～18:30のシフト制（延長時間あり）<br>
               9h拘束、実働8時間<br>
               出勤する時間と曜日で基本給が変わります
@@ -184,7 +184,7 @@
             <dt class="p-recruit-page__req-term">応募資格</dt>
             <dd class="p-recruit-page__req-desc">
               資格をお持ちの方。<br>
-              <span class="p-recruit-page__req-note">※資格取得見込みの方はお気軽にご相談ください。</span>
+              <span class="p-recruit-page__req-note qualifications-note">※資格取得見込みの方はご相談ください。</span>
             </dd>
           </div>
 
@@ -216,9 +216,7 @@
 
           <div class="p-recruit-page__req-item inview p-recruit-page__req-item-big-pb no-pd-SP">
             <dt class="p-recruit-page__req-term">保険</dt>
-            <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-fs16">
-              厚生年金・健康保険・雇用保険・労災保険 完備
-            </dd>
+            <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-fs16  insurance-term">厚生年金・健康保険・雇用保険<br class="sp_only">・労災保険 &nbsp;完備</dd>
           </div>
 
           <div class="p-recruit-page__req-item inview">
@@ -228,7 +226,7 @@
             </dd>
           </div>
 
-          <div class="p-recruit-page__req-item inview">
+          <div class="p-recruit-page__req-item inview pay-raise">
             <dt class="p-recruit-page__req-term">昇給</dt>
             <dd class="p-recruit-page__req-desc">
               年一回（業績評価による）
@@ -238,15 +236,13 @@
           <div class="p-recruit-page__req-item inview">
             <dt class="p-recruit-page__req-term">休暇</dt>
             <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-fs16">
-              年末年始・産前産後休暇・育児休暇・看護休暇制度あり
+              年末年始・産前産後休暇・<br class="sp_only">育児休暇・看護休暇制度あり
             </dd>
           </div>
 
-          <div class="p-recruit-page__req-item inview">
+          <div class="p-recruit-page__req-item other-item inview">
             <dt class="p-recruit-page__req-term">その他</dt>
-            <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-fs16">
-              交通費全額支給。予防接種補助など福利厚生充実。
-            </dd>
+            <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-fs16">交通費全額支給。<br class="sp_only">予防接種補助など福利厚生充実。</dd>
           </div>
 
         </dl>
@@ -285,7 +281,7 @@
                 <span class="accordion-icon">▼</span>
               </button>
               <div class="c-accordion__answer accordion-content">
-                <p>当園のスタッフは、保育士や幼稚園教諭など、保育に関する専門的な資格を持つ人材です。また、多彩な経験を持ち、子どもたちとの信頼関係を築きながら、安心して成長できる環境を提供しています。定期的な研修やワークショップを通じて、スキルや知識の向上に努めています。</p>
+                <p>当園のスタッフは、保育士や幼稚園教諭など、保育に関する専門的な資格を持つ人材です。<br class="sp_only">また、多彩な経験を持ち、子どもたちとの信頼関係を築きながら、安心して成長できる環境を提供しています。<br class="sp_only">定期的な研修やワークショップを通じて、スキルや知識の向上に努めています。</p>
               </div>
             </div>
           </div>
@@ -293,9 +289,9 @@
           <!-- アコーディオン２項目目 -->
           <div>
             <div class="c-accordion__item inview">
-              <button type="button" class="c-accordion__question accordion-header">
+              <button type="button" class="c-accordion__question accordion-header accordion-header-item">
                 子どもたちに提供される食事や健康管理について教えてください。
-                <span class="accordion-icon">▼</span>
+                <span class="accordion-icon accordion-icon-item">▼</span>
               </button>
               <div class="c-accordion__answer accordion-content">
                 <p>当園では、バランスの取れた食事や健康管理に特に配慮しています。栄養士の監修のもと、子どもたちの成長に必要な栄養を考慮した食事を提供しています。また、日々の健康管理や安全管理にも十分な配慮をし、保護者の皆様に安心してお子さまをお預けいただける環境を整えています。</p>
@@ -306,9 +302,9 @@
           <!-- アコーディオン３項目目 -->
           <div>
             <div class="c-accordion__item inview">
-              <button type="button" class="c-accordion__question accordion-header">
+              <button type="button" class="c-accordion__question accordion-header accordion-header-item">
                 保護者とのコミュニケーションはどのように行われていますか？
-                <span class="accordion-icon">▼</span>
+                <span class="accordion-icon accordion-icon-item">▼</span>
               </button>
               <div class="c-accordion__answer accordion-content">
                 <p>当園では、保護者との密なコミュニケーションを大切にしています。定期的な面談や保護者会、またはLINEやメールなどのSNSを通じて、子どもたちの様子や日々の過ごし方についての情報共有を行っています。保護者の皆様との信頼関係を築きながら、お子さまの成長を共にサポートしています。</p>

@@ -308,11 +308,11 @@ img {
 @media screen and (max-width: 1024px) {
   .p-recruit-page__contact-inner,
   .p-contact__contact-inner {
-    padding: 3.2rem 1.5rem;
+    padding: 4.6rem 1.5rem;
   }
 }
-.p-recruit-page__contact-inner--confirm,
-.p-contact__contact-inner--confirm {
+.p-recruit-page__contact-inner-confirm,
+.p-contact__contact-inner-confirm {
   margin: 12rem 0 0;
 }
 .p-form__list {
@@ -330,16 +330,16 @@ img {
   .p-form__item {
     align-items: start;
     flex-direction: column;
-    gap: 1.3rem;
+    gap: 0.2rem;
     margin: 0;
-    margin-bottom: 1.6rem;
+    margin-bottom: 1.1rem;
   }
 }
 .p-form__item:first-child {
   padding-top: 0;
 }
 .p-form__label p {
-  width: 33rem;
+  width: 30rem;
   flex-shrink: 0;
   font-size: 1.6rem;
   color: #55000C;
@@ -379,8 +379,7 @@ img {
   height: 4rem;
   border: 1px solid #333333;
   border-radius: 0.4rem;
-  padding: 0;
-  padding-right: 1.6rem;
+  padding: 0 1.6rem;
   font-size: 1.6rem;
   color: #333333;
   letter-spacing: 0.1em;
@@ -486,6 +485,11 @@ img {
   flex-wrap: wrap;
   gap: 2.4rem;
 }
+@media screen and (max-width: 1024px) {
+  .p-form__radio-group.is-row .wpcf7-form-control.wpcf7-radio {
+    gap: 0.9rem;
+  }
+}
 .p-form__address-group {
   display: flex;
   flex-direction: column;
@@ -495,6 +499,11 @@ img {
   display: flex;
   align-items: center;
   gap: 1rem;
+}
+@media screen and (max-width: 1024px) {
+  .p-form__address-row p {
+    gap: 0.5rem;
+  }
 }
 .p-form__address-row p .wpcf7-form-control-wrap {
   flex: 1;
@@ -521,7 +530,7 @@ img {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.8rem;
-    margin: 0 0 4.8rem;
+    margin: 0 0 4.7rem;
   }
 }
 .p-form__privacy-label {
@@ -554,6 +563,11 @@ img {
   position: relative;
   flex-shrink: 0;
 }
+@media screen and (max-width: 1024px) {
+  .p-form__privacy-label input[type=checkbox] {
+    margin: 0;
+  }
+}
 .p-form__privacy-label input[type=checkbox]:checked {
   background-color: #55000C;
 }
@@ -573,7 +587,7 @@ img {
   letter-spacing: 0.1em;
   line-height: 1;
   font-weight: 400;
-  padding: 0.2rem 0.6rem;
+  padding: 0.4rem 0.8rem;
   border-radius: 0.4rem;
 }
 .p-form__submit-wrap {
@@ -586,7 +600,7 @@ img {
   font-family: "Font Awesome 6 Free";
   font-weight: 900;
   position: absolute;
-  right: calc(50% - 14rem + 2rem);
+  right: calc(50% - 14.5rem + 2rem);
   top: 50%;
   transform: translateY(-50%);
   font-size: 1.6rem;
@@ -622,7 +636,14 @@ img {
 }
 @media screen and (max-width: 1024px) {
   .badge-privacy {
-    margin-left: 6.5rem;
+    margin-left: 6.7rem;
+    margin-top: 1rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .badge-privacy-wrap p {
+    gap: 0;
   }
 }
 
@@ -634,9 +655,75 @@ img {
   display: flex;
   align-items: center;
 }
+@media screen and (max-width: 1024px) {
+  .wpcf7-list-item label {
+    gap: 1rem;
+  }
+}
+
 .p-form__item-recruit_message {
   margin: 0 0 1.4rem;
 }
+@media screen and (max-width: 1024px) {
+  .graduate-item {
+    margin-bottom: 1.3rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .name-item {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .tel-item {
+    margin-bottom: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .address-item {
+    margin-bottom: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .mail-item {
+    margin-bottom: 1.3rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .school-item {
+    margin-bottom: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .subject-item {
+    margin-bottom: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .kind-item {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .area-item {
+    margin-bottom: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .address-item {
+    gap: 0.7;
+  }
+}
+
 .l-main-visual {
   padding: 30.3rem 0 0;
   margin-bottom: 1.2rem;
@@ -4582,7 +4669,7 @@ body {
 @media screen and (max-width: 1024px) {
   .p-recruit-page__title {
     font-size: 2rem;
-    margin: 0 auto 1rem;
+    margin: 0 auto 1.6rem;
   }
 }
 .p-recruit-page__subtitle {
@@ -4755,7 +4842,7 @@ body {
     flex-direction: column;
     align-items: flex-start;
     gap: 2.4rem;
-    padding: 0 0 2.4rem;
+    padding: 0 0 2.6rem;
   }
 }
 .p-recruit-page__req-item:last-child {
@@ -4802,7 +4889,7 @@ body {
   .p-recruit-page__req-desc {
     padding-left: 0;
     font-size: 1.4rem;
-    padding: 0 1.3rem;
+    padding: 0 1.3rem 0 1.5rem;
   }
 }
 @media screen and (max-width: 1024px) {
@@ -4817,6 +4904,7 @@ body {
 @media screen and (max-width: 1024px) {
   .p-recruit-page__req-note {
     font-size: 1.2rem;
+    line-height: 1.2;
   }
 }
 .p-recruit-page__faq {
@@ -4877,7 +4965,7 @@ body {
 }
 
 .c-accordion {
-  margin-bottom: 2rem;
+  margin-bottom: 2.2rem;
   width: 100%;
   margin: 0 auto;
 }
@@ -4897,13 +4985,15 @@ body {
 }
 @media screen and (max-width: 1024px) {
   .c-accordion__item:has(.c-accordion__question.active) .c-accordion__question::after {
-    left: 3rem;
-    right: 1rem;
+    left: 2rem;
+    right: 2.4rem;
+    bottom: 1.5rem;
   }
 }
 @media screen and (max-width: 1024px) {
   .c-accordion__item {
     width: 100%;
+    margin: 0 auto 2.65rem;
   }
 }
 .c-accordion__question {
@@ -4914,22 +5004,25 @@ body {
   letter-spacing: 0.2em;
   line-height: 1;
   font-weight: 400;
-  padding: 3.2rem 0;
+  padding: 3.1rem 0;
   display: flex;
   align-items: center;
+  gap: 3rem;
   position: relative;
   cursor: pointer;
   text-align: left;
 }
 @media screen and (max-width: 1024px) {
   .c-accordion__question {
-    font-size: 1.4rem;
+    font-size: 1.6rem;
     margin-right: 1.2rem;
     font-weight: 400;
     text-align: left;
     height: auto;
     display: flex;
     align-items: baseline;
+    gap: 3rem;
+    line-height: 1.5;
   }
 }
 .c-accordion__question::before {
@@ -4937,14 +5030,10 @@ body {
   text-transform: uppercase;
   font-size: 1.8rem;
   letter-spacing: 0.04em;
-  margin-right: 2rem;
 }
 @media screen and (max-width: 1024px) {
   .c-accordion__question::before {
     font-weight: 400;
-    padding-left: 1%;
-    margin-right: 3.2rem;
-    margin-left: -1%;
   }
 }
 .c-accordion__answer {
@@ -4957,13 +5046,13 @@ body {
   font-weight: 400;
   display: flex;
   align-items: flex-start;
+  gap: 3rem;
   cursor: pointer;
-  padding: 0 0 2%;
+  padding: 2.4rem 0 3rem;
 }
 @media screen and (max-width: 1024px) {
   .c-accordion__answer {
     font-size: 1.4rem;
-    margin-right: 1.2rem;
     font-weight: 400;
     line-height: 1.5;
   }
@@ -4973,12 +5062,9 @@ body {
   font-size: 1.8rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  margin-right: 2rem;
 }
 @media screen and (max-width: 1024px) {
   .c-accordion__answer::before {
-    margin-right: 1.5rem;
-    margin-left: 0.2rem;
     font-weight: 400;
   }
 }
@@ -4986,41 +5072,55 @@ body {
 .accordion-icon {
   position: absolute;
   top: 50%;
-  right: 3rem;
-  font-size: 1.2rem;
+  transform: translate(-50%, -50%);
+  right: 2.3rem;
+  font-size: 1.4rem;
   color: #EF8F9C;
 }
 @media screen and (max-width: 1024px) {
   .accordion-icon {
-    top: 40%;
-    right: 3%;
+    top: 56%;
+    right: 4%;
     font-size: 1.4rem;
   }
 }
 
+@media screen and (max-width: 1024px) {
+  .accordion-icon-item {
+    top: 51%;
+    right: 6.5%;
+  }
+}
+
 .accordion-header {
-  padding-left: 3.2rem;
+  padding-left: 3rem;
   padding-right: 5.5rem;
 }
 @media screen and (max-width: 1024px) {
   .accordion-header {
-    padding: 2rem 3.2rem;
+    padding: 2.8rem 2.2rem;
+    padding-right: 3.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .accordion-header-item {
+    padding: 2.8rem 6rem 3.1rem 3rem;
   }
 }
 
 .c-accordion__answer {
-  padding-left: 2.2rem;
-  padding-right: 5.5rem;
+  padding-left: 2.85rem;
+  padding-right: 3.2rem;
 }
 @media screen and (max-width: 1024px) {
   .c-accordion__answer {
-    padding: 0em 1.8em 1.2em 0.8em;
+    padding: 1.8rem 3rem 2.5rem 2.2rem;
   }
 }
 
 .accordion-content p {
   padding: 0;
-  width: 90%;
 }
 @media screen and (max-width: 1024px) {
   .req-desc-p12 {
@@ -5037,6 +5137,7 @@ body {
 @media screen and (max-width: 1024px) {
   .p-recruit-page__req-item-gap {
     gap: 3.5rem;
+    padding: 0 0 3.5rem;
   }
 }
 
@@ -5050,6 +5151,48 @@ body {
 @media screen and (max-width: 1024px) {
   .no-pd-SP {
     padding: 0;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .requirements-title {
+    margin: 0 0 1rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .work-place {
+    padding: 0 0 2rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .work-time {
+    padding: 0 0rem 0 1.5rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .qualifications-note {
+    font-size: 1.4rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .insurance-term {
+    padding: 0 0rem 3rem 1.2rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .pay-raise {
+    padding: 0 0 2rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .other-item {
+    gap: 1.4rem;
   }
 }
 
@@ -5103,6 +5246,31 @@ body {
   }
   .p-form--confirm .p-form__confirm-text {
     font-size: 1.4rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .recruit-confirm-inner {
+    padding: 6.2rem 1.5rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__list-recruit_confirm .p-form__item {
+    gap: 0.55rem;
+    margin-bottom: 1.4rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .confirm_birthday {
+    gap: 0.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .address-text {
+    gap: 0.4rem;
   }
 }
 
@@ -5223,7 +5391,7 @@ body {
 }
 
 .contact-confirm-btn {
-  margin: 4.8rem 0 0;
+  margin: 3.2rem 0 0;
 }
 
 .p-form__privacy-contact .wpcf7-list-item label {
@@ -5240,16 +5408,72 @@ body {
   line-height: 1.5;
 }
 
+.p-form__item-input {
+  gap: 3.2rem;
+}
+@media screen and (max-width: 1024px) {
+  .p-form__item-input {
+    gap: 0;
+  }
+}
+
+.address-row-input p {
+  gap: 0.5rem;
+}
+@media screen and (max-width: 1024px) {
+  .address-row-input p {
+    gap: 0;
+    line-height: 0.8;
+  }
+}
+
+.p-form__item-input:last-child {
+  margin: 0 0 0.5rem;
+}
+@media screen and (max-width: 1024px) {
+  .p-form__item-input:last-child {
+    margin: 0;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__item-name {
+    gap: 0.6rem;
+    margin-bottom: 1.2rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__item-age {
+    gap: 1.1rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__item-tel {
+    gap: 1rem;
+    margin-bottom: 1.3rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__item-textarea {
+    gap: 0rem;
+  }
+}
+
 .p-form__confirm-text {
   font-size: 1.6rem;
   color: #55000C;
   line-height: 1.8;
-  padding-top: 0.8rem;
+  padding: 0 0 0 3.2rem;
 }
 @media screen and (max-width: 1024px) {
   .p-form__confirm-text {
     font-size: 1.4rem;
-    padding-top: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
   }
 }
 
@@ -5272,7 +5496,7 @@ body {
 }
 @media screen and (max-width: 1024px) {
   .p-contact__contact-inner--confirm {
-    padding: 4.8rem 2rem;
+    padding: 4.6rem 1.5rem;
   }
 }
 
@@ -5292,6 +5516,80 @@ body {
   letter-spacing: 0.1em;
   line-height: 1.5;
   font-weight: 400;
+}
+
+.address-group-info {
+  padding-right: 9rem;
+}
+@media screen and (max-width: 1024px) {
+  .address-group-info {
+    padding: 0;
+  }
+}
+
+.address-group-lastInfo {
+  padding-right: 5.5rem;
+}
+@media screen and (max-width: 1024px) {
+  .address-group-lastInfo {
+    padding: 0;
+  }
+}
+
+.p-form__list-recruit_confirm {
+  margin: 0 auto 3.6rem;
+}
+@media screen and (max-width: 1024px) {
+  .p-form__item-child_age {
+    gap: 1rem;
+    margin-bottom: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__item-address-group {
+    gap: 1rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__list-recruit_confirm .p-form--confirm__item {
+    gap: 0rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__list-recruit_confirm .p-form__confirm-text {
+    font-size: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form--confirm .p-form__list-contact {
+    gap: 0;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__list-contact .p-form--confirm__item {
+    margin-bottom: 1rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form__list-contact .p-form__item-contact {
+    gap: 1rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-form--confirm .p-form__item-contact .p-form__confirm-text {
+    margin-bottom: 0;
+  }
+}
+
+.p-form__address-group-contact {
+  gap: 0;
 }
 
 .p-thanks {

@@ -1,48 +1,75 @@
-<section class="p-form p-form__confirm">
-  <dl class="p-form__list">
+<section class="p-form p-form--confirm">
+  <dl class="p-form__list p-form__list-recruit_confirm p-form__list-contact">
 
     <!-- お名前 -->
-    <div class="p-form__item inview">
-      <dt class="p-form__label p-form__confirm__label">
+    <div class="p-form__item inview p-form--confirm__item">
+      <dt class="p-form__label">
         <span>お名前</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
-
       <dd class="p-form__input">
         <p class="p-form__confirm-text">[multiform your_name]</p>
       </dd>
     </div>
 
     <!-- お子様のご年齢 -->
-    <div class="p-form__item inview">
-      <dt class="p-form__label p-form__confirm__label">
+    <div class="p-form__item inview p-form__item-contact">
+      <dt class="p-form__label">
         <span>お子様のご年齢</span>
         <span class="p-form__badge is-optional">任意</span>
       </dt>
-
       <dd class="p-form__input">
         <p class="p-form__confirm-text">[multiform child_age]</p>
       </dd>
     </div>
 
     <!-- ご住所 -->
-    <div class="p-form__item inview">
-      <dt class="p-form__label p-form__confirm__label">
+    <!-- <div class="p-form__item inview address-item">
+      <dt class="p-form__label">
+        <span>ご住所</span>
+        <span class="p-form__badge is-optional">任意</span>
+      </dt>
+      <dd class="p-form__input p-form__address-group">
+        <p class="p-form__confirm-text address-text">
+          <span class="address-group-info">郵便番号</span>
+          [multiform postal_code]
+        </p>
+        <p class="p-form__confirm-text address-text">
+          <span class="address-group-info">都道府県</span>
+          [multiform prefecture]
+        </p>
+        <p class="p-form__confirm-text address-text">
+          <span class="address-group-info">市区町村</span>
+          [multiform city]
+        </p>
+        <p class="p-form__confirm-text address-text">
+          <span class="address-group-info address-group-lastInfo">番地、建物名</span>
+          [multiform address_rest]
+        </p>
+      </dd>
+    </div> -->
+
+    <!-- 採用情報ベースご住所 -->
+    <div class="p-form__item inview address-item p-form__item-contact">
+      <dt class="p-form__label">
         <span>ご住所</span>
         <span class="p-form__badge is-optional">任意</span>
       </dt>
 
-      <dd class="p-form__input p-form__address-group">
-        <p class="p-form__confirm-text">郵便番号：[multiform postal_code]</p>
-        <p class="p-form__confirm-text">都道府県：[multiform prefecture]</p>
-        <p class="p-form__confirm-text">市区町村：[multiform city]</p>
-        <p class="p-form__confirm-text">番地、建物名：[multiform address_rest]</p>
+      <dd class="p-form__input p-form__address-group p-form__address-group-contact">
+        <p class="p-form__confirm-text address-text"><span class="address-group-info">郵便番号</span>[multiform postal_code]
+        </p>
+        <p class="p-form__confirm-text address-text"><span class="address-group-info">都道府県</span>[multiform prefecture]
+        </p>
+        <p class="p-form__confirm-text address-text"><span class="address-group-info">市区町村</span>[multiform city]</p>
+        <p class="p-form__confirm-text address-text"><span
+            class="address-group-info address-group-lastInfo">番地、建物名</span>[multiform address_rest]</p>
       </dd>
     </div>
 
     <!-- 電話番号 -->
-    <div class="p-form__item inview">
-      <dt class="p-form__label p-form__confirm__label">
+    <div class="p-form__item inview  p-form__item-contact">
+      <dt class="p-form__label">
         <span>電話番号</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
@@ -52,8 +79,8 @@
     </div>
 
     <!-- メールアドレス -->
-    <div class="p-form__item inview">
-      <dt class="p-form__label p-form__confirm__label">
+    <div class="p-form__item inview  p-form__item-contact">
+      <dt class="p-form__label">
         <span>メールアドレス</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
@@ -63,8 +90,8 @@
     </div>
 
     <!-- お問い合わせの保育園 -->
-    <div class="p-form__item inview">
-      <dt class="p-form__label p-form__confirm__label">
+    <div class="p-form__item inview  p-form__item-contact">
+      <dt class="p-form__label">
         <span>お問い合わせの保育園</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
@@ -74,8 +101,8 @@
     </div>
 
     <!-- お問い合わせ内容 -->
-    <div class="p-form__item inview">
-      <dt class="p-form__label p-form__confirm__label">
+    <div class="p-form__item inview  p-form__item-contact">
+      <dt class="p-form__label">
         <span>お問い合わせ内容</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
@@ -83,10 +110,13 @@
         <p class="p-form__confirm-text">[multiform contact_other_text]</p>
       </dd>
     </div>
+
   </dl>
 
-  <!-- 戻る・送信ボタン -->
-  <div class="p-form__submit-wrap contact-confirm-btn inview">[submit class:p-form__submit-btn "送信"]</div>
+  <!-- 送信ボタン -->
+  <div class="p-form__submit-wrap contact-confirm-btn inview">
+    [submit class:p-form__submit-btn "内容確認"]
+  </div>
 
   <!-- Multi-Step 本番用最終ステップ -->
   <!-- テスト用 -->

@@ -1,5 +1,5 @@
-<section class="p-form">
-  <dl class="p-form__list">
+<section class="p-form p-form--confirm">
+  <dl class="p-form__list p-form__list-recruit_confirm">
 
     <!-- お問い合わせ内容 -->
     <div class="p-form__item inview">
@@ -13,7 +13,7 @@
     </div>
 
     <!-- お問い合わせ内容（その他） -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview js-recruit-other-confirm">
       <dt class="p-form__label">
         <span>お問い合わせ内容（その他）</span>
         <span class="p-form__badge is-optional">任意</span>
@@ -48,7 +48,7 @@
 
 
     <!-- ふりがな -->
-    <div class="p-form__item inview">
+    <!-- <div class="p-form__item inview">
       <dt class="p-form__label">
         <span>ふりがな</span>
         <span class="p-form__badge is-required">必須</span>
@@ -56,7 +56,7 @@
       <dd class="p-form__input">
         <p class="p-form__confirm-text">[multiform recruit_kana]</p>
       </dd>
-    </div>
+    </div> -->
 
 
     <!-- 生年月日 -->
@@ -66,7 +66,7 @@
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_birthday]</p>
+        <p class="p-form__confirm-text confirm_birthday">[multiform recruit_birthday]</p>
       </dd>
     </div>
 
@@ -84,17 +84,18 @@
 
 
     <!-- ご住所 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview address-item">
       <dt class="p-form__label">
         <span>ご住所</span>
-        <span class="p-form__badge is-required">必須</span>
+        <span class="p-form__badge is-optional">任意</span>
       </dt>
 
       <dd class="p-form__input p-form__address-group">
-        <p class="p-form__confirm-text">郵便番号：[multiform recruit_postal_code]</p>
-        <p class="p-form__confirm-text">都道府県：[multiform recruit_prefecture]</p>
-        <p class="p-form__confirm-text">市区町村：[multiform recruit_city]</p>
-        <p class="p-form__confirm-text">番地、建物名：[multiform recruit_address_rest]</p>
+        <p class="p-form__confirm-text address-text"><span class="address-group-info">郵便番号</span>[multiform recruit_postal_code]</p>
+        <p class="p-form__confirm-text address-text"><span class="address-group-info">都道府県</span>[multiform recruit_prefecture]</p>
+        <p class="p-form__confirm-text address-text"><span class="address-group-info">市区町村</span>[multiform recruit_city]</p>
+        <p class="p-form__confirm-text address-text"><span class="address-group-info address-group-lastInfo">番地、建物名</span>[multiform
+          recruit_address_rest]</p>
       </dd>
     </div>
 
@@ -102,7 +103,7 @@
     <div class="p-form__item inview">
       <dt class="p-form__label">
         <span>電話番号</span>
-        <span class="p-form__badge is-required">必須</span>
+        <span class="p-form__badge is-optional">任意</span>
       </dt>
       <dd class="p-form__input">
         <p class="p-form__confirm-text">[multiform recruit_tel]</p>
@@ -185,7 +186,7 @@
     <div class="p-form__item inview">
       <dt class="p-form__label">
         <span>ご要望・ご質問</span>
-        <span class="p-form__badge is-optional">任意</span>
+        <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
         <p class="p-form__confirm-text">[multiform recruit_message]</p>
@@ -206,3 +207,18 @@
   [multistep multistep-675 last_step send_email "/wp-test/contact-thanks"]
 
 </section>
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const otherConfirm = document.querySelector('.js-recruit-other-confirm');
+
+    if (!otherConfirm) return;
+
+    const text = otherConfirm.querySelector('.p-form__confirm-text');
+
+    if (!text || !text.textContent.trim()) {
+      otherConfirm.style.display = 'none';
+    }
+  });
+</script>

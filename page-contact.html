@@ -2,7 +2,7 @@
   <dl class="p-form__list">
 
     <!-- お名前 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview p-form__item-input p-form__item-name">
       <dt class="p-form__label">
         <span>お名前</span>
         <span class="p-form__badge is-required">必須</span>
@@ -11,7 +11,7 @@
     </div>
 
     <!-- お子様のご年齢 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview p-form__item-input p-form__item-age">
       <dt class="p-form__label">
         <span>お子様のご年齢</span>
         <span class="p-form__badge is-optional">任意</span>
@@ -20,7 +20,7 @@
     </div>
 
     <!-- ご住所 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview p-form__item-input">
       <dt class="p-form__label">
         <span>ご住所</span>
         <span class="p-form__badge is-optional">任意</span>
@@ -28,12 +28,12 @@
 
       <dd class="p-form__input p-form__address-group p-form__address-group--contact">
 
-        <div class="p-form__address-row">
+        <div class="p-form__address-row address-row-input">
           <span class="p-form__address-sublabel">郵便番号</span>
           [text postal_code class:p-form__text class:p-form__text-contact inputmode:numeric placeholder "例：1234567"]
         </div>
 
-        <div class="p-form__address-row">
+        <div class="p-form__address-row address-row-input">
           <span class="p-form__address-sublabel">都道府県</span>
           [select prefecture class:p-form__select
           "北海道"
@@ -85,12 +85,12 @@
           "沖縄県"]
         </div>
 
-        <div class="p-form__address-row">
+        <div class="p-form__address-row address-row-input">
           <span class="p-form__address-sublabel">市区町村</span>
           [text city class:p-form__text]
         </div>
 
-        <div class="p-form__address-row">
+        <div class="p-form__address-row address-row-input">
           <span class="p-form__address-sublabel">番地、建物名</span>
           [text address_rest class:p-form__text]
         </div>
@@ -100,7 +100,7 @@
 
 
     <!-- 電話番号 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview p-form__item-input p-form__item-tel">
       <dt class="p-form__label">
         <span>電話番号</span>
         <span class="p-form__badge is-required">必須</span>
@@ -109,7 +109,7 @@
     </div>
 
     <!-- メールアドレス -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview p-form__item-input">
       <dt class="p-form__label">
         <span>メールアドレス</span>
         <span class="p-form__badge is-required">必須</span>
@@ -118,7 +118,7 @@
     </div>
 
     <!-- お問い合わせの保育園 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview p-form__item-input">
       <dt class="p-form__label">
         <span>お問い合わせの保育園</span>
         <span class="p-form__badge is-required">必須</span>
@@ -127,7 +127,7 @@
     </div>
 
     <!-- お問い合わせ内容 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item inview p-form__item-input p-form__item-textarea">
       <dt class="p-form__label">
         <span>お問い合わせ内容</span>
         <span class="p-form__badge is-required">必須</span>
@@ -139,7 +139,7 @@
 
 
   <!-- プライバシーポリシー同意 -->
-  <div class="p-form__privacy p-form__privacy-contact inview">
+  <div class="p-form__privacy p-form__privacy-contact inview p-form__item-input">
     <label class="p-form__privacy-label p-form__privacy-label-contact">
       [acceptance privacy_consent]
       <span class="p-form__privacy-text">利用規約と個人情報の<br class="sp_only">取り扱いについて同意する</span>
