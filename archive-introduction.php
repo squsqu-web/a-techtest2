@@ -179,7 +179,7 @@
 
 
         <!-- ページネーション -->
-        <div class="c-pagination js-stagger" id="introduction-pagi" data-aos="fade-up">
+        <div class="c-pagination introduction-pagination js-stagger" id="introduction-pagi" data-aos="fade-up">
           <?php the_posts_pagination(array(
             'mid_size'  => 2,
             'prev_text' => '<i class="fa-solid fa-chevron-left boby-fa introduction-arrow"></i>',

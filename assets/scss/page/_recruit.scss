@@ -226,24 +226,20 @@
   &__req-item {
     display: flex;
     align-items: center;
-    padding: 3.1rem 0 3.1rem;
-
-    // 下側に破線を表示
-    background: repeating-linear-gradient(to right,
-        v.$color-main 0 2px,
-        transparent 2px 6px) left bottom / 100% 1px no-repeat;
+    padding: 3.2rem 0 3.2rem;
+    border-top: 1px dashed v.$color-main;
 
     @include mq(lg) {
       flex-direction: column;
       align-items: flex-start;
       gap: 2.4rem;
-      padding: 0 0 2.6rem;
+      padding: 0 0 2.4rem;
     }
 
 
 
     &:last-child {
-      background: none;
+      border-bottom: 1px dashed v.$color-main;
     }
   }
 
@@ -300,12 +296,12 @@
   }
 
   &__req-note {
-    font-size: 1.4rem;
+    font-size: 1.6rem;
     letter-spacing: 0.2em;
 
     @include mq(lg) {
       font-size: 1.2rem;
-      line-height: 1.2;
+      line-height: 1.5;
     }
   }
 
@@ -609,4 +605,10 @@
   @include mq(lg) {
     gap: 1.4rem;
   }
+}
+
+.p-recruit-page__req-desc-sm {
+  font-size: 1.4rem;
+
+  @include mq(lg) {}
 }

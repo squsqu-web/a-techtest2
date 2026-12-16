@@ -322,7 +322,7 @@
 
               <table class="p-introduction-single-overview__table p-introduction-single-overview__table--week">
 
-                <thead>
+                <thead class="week-schedule">
                   <tr>
 
                     <?php if (have_rows('overview_week_schedule')) : ?>

@@ -13,7 +13,7 @@
 
     <div class="p-hero__text" data-aos="fade-up">
       <img src="<?php echo get_template_directory_uri(); ?>/img/svg/Vector.svg" alt="" class="l-header__icon" data-aos="fade-up" width="516" height="413">
-      <p class="p-hero__text-comment">一人ひとりの輝きが、<br>未来を彩る</p>
+      <p class="p-hero__text-comment">一人ひとり<span class="p-hero__text-comment-sm">の</span>輝き<span class="p-hero__text-comment-sm">が</span>、<br>未来<span class="p-hero__text-comment-sm">を</span>彩る</p>
     </div>
 
     <!-- お知らせ -->

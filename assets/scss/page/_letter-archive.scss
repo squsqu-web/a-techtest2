@@ -9,7 +9,7 @@
 
     @include mq(lg) {
       width: 92%;
-      margin: 8rem auto;
+      margin: 8.2rem auto 8rem;
     }
   }
 
@@ -32,9 +32,13 @@
   display: flex;
   gap: 3.2rem;
 
-  @include mq(lg) {
+  @media screen and (max-width: 1300px) {
     display: block;
   }
+
+  // @include mq(lg) {
+  //   display: block;
+  // }
 
   // ==============================
   // 検索フォームと記事一覧
@@ -60,7 +64,12 @@
   &__search-title-wrap {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: .8rem;
+
+    @include mq(lg) {
+      margin: 0 0 .8rem;
+      gap: .5rem;
+    }
   }
 
   &__search-title-icon {
@@ -78,6 +87,7 @@
 
     @include mq(lg) {
       font-size: 2rem;
+      margin: 0;
     }
   }
 
@@ -104,12 +114,35 @@
   &__search-school-wrap {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: .8rem;
   }
 
   &__search-select {
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      right: 2rem;
+      transform: translateY(-50%) rotate(45deg);
+
+      width: .8rem;
+      height: .8rem;
+
+      border-right: 2px solid v.$color-main-2;
+      border-bottom: 2px solid v.$color-main-2;
+
+      pointer-events: none;
+
+      @include mq(lg) {
+        right: 1.6rem;
+      }
+    }
 
     select {
+      appearance: none;
+      -webkit-appearance: none;
       height: 3.6rem;
       padding: 0 1.5rem;
       border: 1px solid v.$color-main-2;
@@ -119,21 +152,49 @@
       cursor: pointer;
       border-radius: 8px;
       border-bottom: 1px solid v.$color-main;
+
+      @include mq(lg) {
+        padding: 0 1rem;
+        font-size: 1.4rem;
+      }
     }
 
     &--area {
       width: 24rem;
 
+      &::after {
+        @include mq(lg) {
+          right: 1.8rem;
+        }
+      }
+
       select {
         width: 100%;
+        letter-spacing: 0.1em;
+
+        @include mq(lg) {
+          padding: 0 1.5rem;
+        }
       }
     }
 
     &--school {
       width: 20rem;
 
+      &::after {
+        @include mq(lg) {
+          right: 1.4rem;
+        }
+      }
+
       select {
         width: 100%;
+        letter-spacing: 0.1em;
+        padding: 0 1rem;
+
+        @include mq(lg) {
+          padding: 0 1.2rem;
+        }
       }
     }
   }
@@ -328,7 +389,7 @@
     @include mq(lg) {
       width: 100%;
       border-left: none;
-      padding: 1.2rem 1.5rem;
+      padding: 1.2rem 1.2rem;
       margin-top: 3rem;
       border-top: 1px solid v.$color-main;
     }
@@ -365,14 +426,14 @@
     font-weight: v.$Regular;
 
     position: relative;
-    padding-left: 1rem;
+    padding-left: 1.8rem;
     margin-bottom: 1rem;
 
     // 左側のピンクの棒
     &::before {
       content: "";
       position: absolute;
-      left: 0;
+      left: 0.5rem;
       top: 50%;
       transform: translateY(-50%);
 
@@ -416,6 +477,7 @@
     font-weight: v.$Regular;
 
     margin-bottom: 1.2rem;
+    margin-left: .8rem;
 
     width: 6.2rem;
     height: 2.2rem;
@@ -436,5 +498,105 @@
 .c-pagination.c-pagination-letter-archive {
   @include mq(lg) {
     margin-bottom: 3.2rem;
+  }
+}
+
+
+
+.c-pagination {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    justify-content: center;
+
+    .page-numbers {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+
+      width: 3.6rem;
+      height: 3.6rem;
+      padding: 0;
+
+      border-radius: .8rem;
+
+      font-size: 1.6rem;
+      color: v.$color-text;
+      letter-spacing: 0.1em;
+      line-height: 1.2;
+      font-weight: v.$Regular;
+
+      background-color: v.$color-white;
+      border: 1px solid v.$color-text;
+
+      text-decoration: none;
+      cursor: pointer;
+
+      transform: translateY(0) scale(1);
+      transition: transform .4s ease;
+
+      @include mq(lg) {
+        width: 3.6rem;
+        height: 3.6rem;
+        font-size: 1.4rem;
+        border-radius: .8rem;
+      }
+
+      &:hover {
+        transform: translateY(-3px) scale(1.03);
+      }
+
+      &.current {
+        background-color: v.$color-text;
+        color: v.$color-white;
+      }
+
+      &.dots {
+        background: none;
+        box-shadow: none;
+        border: none;
+        cursor: default;
+        color: v.$color-main;
+      }
+
+      &.prev,
+      &.next {
+        position: relative;
+        font-size: 0;
+
+        @include mq(lg) {
+          width: 3.6rem;
+          height: 3.6rem;
+          font-size: 1.4rem;
+          border-radius: .8rem;
+        }
+
+        &::before {
+          content: "";
+          position: absolute;
+          top: 50%;
+          left: 50%;
+
+          width: .7rem;
+          height: .7rem;
+
+          border-top: 1.5px solid v.$color-text;
+          border-right: 1.5px solid v.$color-text;
+        }
+      }
+
+      &.prev::before {
+        transform: translate(-35%, -50%) rotate(-135deg);
+      }
+
+      &.next::before {
+        transform: translate(-65%, -50%) rotate(45deg);
+      }
+    }
   }
 }

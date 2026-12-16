@@ -52,7 +52,8 @@
   &__item {
     display: flex;
     align-items: center;
-    margin: 0 0 1.6rem;
+    margin: 0 0 1.2rem;
+    gap: 3rem;
 
     @include mq(lg) {
       align-items: start;
@@ -230,7 +231,7 @@
     .wpcf7-form-control.wpcf7-radio {
       display: flex;
       flex-direction: column;
-      gap: 1.2rem;
+      gap: 1.1rem;
     }
 
     // ラジオ1項目
@@ -293,7 +294,7 @@
       .wpcf7-form-control.wpcf7-radio {
         flex-direction: row;
         flex-wrap: wrap;
-        gap: 2.4rem;
+        gap: 1rem;
 
         @include mq(lg) {
           gap: .9rem;
@@ -311,7 +312,7 @@
   &__address-row p {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: .8rem;
 
     @include mq(lg) {
       gap: .5rem;
@@ -338,7 +339,7 @@
     align-items: center;
     justify-content: center;
     gap: .6rem;
-    margin: 0rem 0 4rem;
+    margin: 0rem 0 4.5rem;
 
     @include mq(lg) {
       flex-direction: column;
@@ -466,7 +467,7 @@
     }
 
     @include mq(lg) {
-      // width: 100%;
+      height: 5.5rem;
     }
   }
 }
@@ -493,6 +494,7 @@
 .wpcf7-list-item label {
   display: flex;
   align-items: center;
+  gap: 1rem;
 
   @include mq(lg) {
     gap: 1rem;
@@ -501,60 +503,86 @@
 
 
 .p-form__item-recruit_message {
-  margin: 0 0 1.4rem;
+  margin: 0 0 1rem;
 
   @include mq(lg) {}
 }
 
 .graduate-item {
+  margin-bottom: 1.6rem;
+
   @include mq(lg) {
     margin-bottom: 1.3rem;
   }
 }
 
 .name-item {
+  margin-bottom: 1.5rem;
+
+  @include mq(lg) {
+    margin-bottom: 1.5rem;
+  }
+}
+
+.name-item-ja {
+  margin-bottom: 2rem;
+
   @include mq(lg) {
     margin-bottom: 1.5rem;
   }
 }
 
 .tel-item {
+  margin-bottom: 1.6rem;
+
   @include mq(lg) {
     margin-bottom: 1.6rem;
   }
 }
 
 .address-item {
+  margin-bottom: 1.7rem;
+
   @include mq(lg) {
     margin-bottom: 1.6rem;
   }
 }
 
 .mail-item {
+  margin-bottom: 1.5rem;
+
   @include mq(lg) {
     margin-bottom: 1.3rem;
   }
 }
 
 .school-item {
+  margin-bottom: 1.6rem;
+
   @include mq(lg) {
     margin-bottom: 1.6rem;
   }
 }
 
 .subject-item {
+  margin-bottom: 1.6rem;
+
   @include mq(lg) {
     margin-bottom: 1.6rem;
   }
 }
 
 .kind-item {
+  margin-bottom: 1.5rem;
+
   @include mq(lg) {
     margin-bottom: 1.5rem;
   }
 }
 
 .area-item {
+  margin-bottom: 1.6rem;
+
   @include mq(lg) {
     margin-bottom: 1.6rem;
   }

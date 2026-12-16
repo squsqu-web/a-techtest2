@@ -9,9 +9,13 @@
 .contents-overlap-wrapper {
   background-image: url(../../img/top-letters__bg.svg);
   position: relative;
+  border-top: 2px dashed v.$color-text;
+  border-bottom: 2px dashed v.$color-text;
 
   @include mq(lg) {
     background-image: url(../../img/top-letters__bg_sp.svg);
+    margin: 8rem auto 0;
+    padding: 0 0 8rem;
   }
 }
 
@@ -31,11 +35,11 @@
 
   &__contents-wrap {
     background-color: v.$color-white;
-    padding: 6rem 4rem 0;
+    padding: 6rem 4rem;
     border-radius: 40px;
 
     @include mq(lg) {
-      padding: 3rem 1.2rem 0;
+      padding: 2.4rem 1.2rem 4.8rem;
       border-radius: 30px;
     }
   }
@@ -47,6 +51,7 @@
 
   @include mq(lg) {
     margin: 8rem 0 0;
+    padding: 4rem 0 0;
   }
 }
 
@@ -136,7 +141,7 @@
     border: 1px solid v.$color-text;
     text-decoration: none;
     transition: 0.3s;
-    width: 20rem;
+    width: 15rem;
     height: 3.5rem;
     @include flex();
 
@@ -151,16 +156,19 @@
     }
 
     @include mq(lg) {
-      font-size: 1.4rem;
+      font-size: 1.6rem;
       width: 15rem;
       height: 3.3rem;
       padding: 0;
+      gap: 1.3rem;
     }
   }
 
   @include mq(lg) {
     justify-content: flex-start;
     margin-bottom: 4rem;
+    margin: 0 0 3.2rem;
+    margin: 0 0 2.4rem;
   }
 }
 
@@ -173,12 +181,13 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
-  margin-bottom: 6rem;
+  margin-bottom: 2.2rem;
 
   &__item {
     width: 100%;
     padding: 1.2rem;
     border-radius: 20px;
+    background-color: v.$color-main-4;
 
     &--small-scale-a {
       background-color: #EDF4FF;
@@ -196,8 +205,8 @@
   @include mq(lg) {
     grid-template-columns: 32rem;
     justify-content: center;
-    gap: 3rem;
-    margin-bottom: 6rem;
+    gap: 2rem;
+    margin-bottom: 2.4rem;
   }
 }
 
@@ -287,6 +296,7 @@
 
     @include mq(lg) {
       font-size: 1.8rem;
+      margin-bottom: 0;
     }
   }
 }
@@ -319,6 +329,12 @@
       background: none;
       border: none;
     }
+  }
+}
+
+.c-pagination.introduction-pagination {
+  @include mq(lg) {
+    margin-bottom: 0rem;
   }
 }
 

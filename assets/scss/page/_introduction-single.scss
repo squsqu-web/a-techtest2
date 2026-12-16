@@ -118,11 +118,12 @@
   background-image: url("../../img/top-letters__bg.svg");
   background-size: cover;
   background-position: top;
+  border-top: 2px dashed v.$color-text;
+  border-bottom: 2px dashed v.$color-text;
 
   // アイコンの基準
   position: relative;
   padding-bottom: 12rem;
-
 
   @include mq(lg) {
     padding-bottom: 8rem;
@@ -506,6 +507,7 @@
 
     @include mq(lg) {
       padding: 1.8rem 1.2rem;
+      padding-right: 8rem;
     }
   }
 
@@ -730,6 +732,8 @@
   position: relative;
   background-image: url("../../img/top-letters__bg.svg");
   margin: 0 auto;
+  border-top: 2px dashed v.$color-text;
+  border-bottom: 2px dashed v.$color-text;
 
   @include mq(lg) {
     background-image: url("../../img/top-letters__bg_sp.svg");
@@ -1043,4 +1047,10 @@
       margin-bottom: 0;
     }
   }
+}
+
+.week-schedule th {
+  padding: 0 0 1rem;
+
+  @include mq(lg) {}
 }

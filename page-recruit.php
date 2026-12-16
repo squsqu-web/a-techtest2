@@ -197,9 +197,9 @@
             </dd>
           </div>
 
-          <div class="p-recruit-page__req-item inview">
+          <div class="p-recruit-page__req-item inview p-recruit-page__req-item-salary">
             <dt class="p-recruit-page__req-term">賞与</dt>
-            <dd class="p-recruit-page__req-desc">
+            <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-sm">
               年2回※月給制の方に限ります。<br>
               期末賞与：対象年度の実績に応じて支給
             </dd>
@@ -207,14 +207,14 @@
 
           <div class="p-recruit-page__req-item inview p-recruit-page__req-item-gap">
             <dt class="p-recruit-page__req-term">休日</dt>
-            <dd class="p-recruit-page__req-desc ">
+            <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-sm">
               土日祝日<br>
               または<br>
               月間10日を選べます。
             </dd>
           </div>
 
-          <div class="p-recruit-page__req-item inview p-recruit-page__req-item-big-pb no-pd-SP">
+          <div class="p-recruit-page__req-item inview no-pd-SP">
             <dt class="p-recruit-page__req-term">保険</dt>
             <dd class="p-recruit-page__req-desc p-recruit-page__req-desc-fs16  insurance-term">厚生年金・健康保険・雇用保険<br class="sp_only">・労災保険 &nbsp;完備</dd>
           </div>

@@ -39,6 +39,13 @@
       transform: translateY(0) scale(1);
       transition: transform .4s ease;
 
+      @include mq(lg) {
+        width: 2.4rem;
+        height: 2.4rem;
+        font-size: 1.4rem;
+        color: red;
+      }
+
       &:hover {
         transform: translateY(-3px) scale(1.03);
       }
@@ -70,6 +77,14 @@
 
         background-color: v.$color-white;
         border: 1px solid v.$color-text;
+
+
+        @include mq(lg) {
+          width: 2.4rem;
+          height: 2.4rem;
+          font-size: 1.4rem;
+          color: red;
+        }
 
         &:hover {
           transform: translateY(-3px);

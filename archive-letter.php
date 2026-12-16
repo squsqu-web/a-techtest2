@@ -191,8 +191,8 @@
             <?php
             the_posts_pagination(array(
               'mid_size'  => 2,
-              'prev_text' => '&lt;',
-              'next_text' => '&gt;',
+              'prev_text' => '',
+              'next_text' => '',
             ));
             ?>
           </div>

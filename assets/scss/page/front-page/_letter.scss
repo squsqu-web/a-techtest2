@@ -5,9 +5,11 @@
   background-image: url("../../img/top-letters__bg.svg");
   margin: 0 auto;
   position: relative;
+  border-top: 2px dashed v.$color-text;
+  border-bottom: 2px dashed v.$color-text;
 
   @include mq(lg) {
-    background-image: url(../../img/top-letters__bg_sp.svg);
+    background-image: url("../../img/top-letters__bg-sp.svg");
   }
 
   &__inner {
@@ -80,7 +82,7 @@
     margin: 0 auto 4rem;
 
     @include mq(lg) {
-      margin: 0 auto 6rem;
+      margin: 0 auto 6.2rem;
     }
   }
 

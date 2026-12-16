@@ -57,28 +57,37 @@
     }
   }
 
-&__text-comment {
-  position: absolute;
-  inset: 0;
 
-  display: grid;
-  place-items: center;
+  &__text-comment {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translate(11%, -50%);
 
-  width: 100%;
-  margin: 0 auto;
+    width: 100%;
+    margin: 0;
 
-  width: max-content;
+    font-size: 4rem;
+    letter-spacing: 0.1em;
+    line-height: 2;
+    font-family: v.$font-accent;
+    font-weight: v.$Regular;
+    color: v.$color-main;
+    text-align: left;
 
-  font-size: 4rem;
-  letter-spacing: 0.1em;
-  line-height: 2;
-  font-family: v.$font-accent;
-  font-weight: v.$Regular;
-  color: v.$color-main;
-  text-align: left;
-
-  @include mq(lg) {
-    font-size: 2.4rem;
+    @include mq(lg) {
+      font-size: 2.4rem;
+      transform: translate(9%, -53%);
+    }
   }
-}
+
+
+  &__text-comment-sm {
+    font-size: 3.6rem;
+    letter-spacing: 0.1em;
+
+    @include mq(lg) {
+      font-size: 2rem;
+    }
+  }
 }

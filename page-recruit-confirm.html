@@ -2,194 +2,198 @@
   <dl class="p-form__list p-form__list-recruit_confirm">
 
     <!-- お問い合わせ内容 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>お問い合わせ内容</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_contact_content]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_contact_content]</p>
       </dd>
     </div>
 
     <!-- お問い合わせ内容（その他） -->
-    <div class="p-form__item inview js-recruit-other-confirm">
+    <div class="p-form__item p-form__recruit-confirm-item inview js-recruit-other-confirm">
       <dt class="p-form__label">
-        <span>お問い合わせ内容（その他）</span>
-        <span class="p-form__badge is-optional">任意</span>
+        <!-- <span>お問い合わせ内容（その他）</span>
+        <span class="p-form__badge is-optional">任意</span> -->
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_contact_other_text]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_contact_other_text]</p>
       </dd>
     </div>
 
     <!-- 卒業予定年月 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>卒業予定年月</span>
         <span class="p-form__badge is-optional">任意</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_graduate_year]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_graduate_year]</p>
       </dd>
     </div>
 
 
     <!-- お名前 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview p-form__recruit-confirm-item-name">
       <dt class="p-form__label">
         <span>お名前</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_name]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_name]</p>
       </dd>
     </div>
 
 
     <!-- ふりがな -->
-    <!-- <div class="p-form__item inview">
+    <!-- <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>ふりがな</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_kana]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_kana]</p>
       </dd>
     </div> -->
 
 
     <!-- 生年月日 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>生年月日</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text confirm_birthday">[multiform recruit_birthday]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text confirm_birthday">[multiform recruit_birthday]</p>
       </dd>
     </div>
 
 
     <!-- 性別 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>性別</span>
         <span class="p-form__badge is-optional">任意</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_gender]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_gender]</p>
       </dd>
     </div>
 
 
     <!-- ご住所 -->
-    <div class="p-form__item inview address-item">
+    <div class="p-form__item p-form__recruit-confirm-item inview address-item">
       <dt class="p-form__label">
         <span>ご住所</span>
         <span class="p-form__badge is-optional">任意</span>
       </dt>
 
-      <dd class="p-form__input p-form__address-group">
-        <p class="p-form__confirm-text address-text"><span class="address-group-info">郵便番号</span>[multiform recruit_postal_code]</p>
-        <p class="p-form__confirm-text address-text"><span class="address-group-info">都道府県</span>[multiform recruit_prefecture]</p>
-        <p class="p-form__confirm-text address-text"><span class="address-group-info">市区町村</span>[multiform recruit_city]</p>
-        <p class="p-form__confirm-text address-text"><span class="address-group-info address-group-lastInfo">番地、建物名</span>[multiform
+      <dd class="p-form__input p-form__address-group p-form__address-group-recruit-confirm">
+        <p class="p-form__confirm-text p-form__recruit-confirm-text address-text"><span class="address-group-info">郵便番号</span>[multiform
+          recruit_postal_code]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text address-text"><span class="address-group-info">都道府県</span>[multiform
+          recruit_prefecture]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text address-text"><span class="address-group-info">市区町村</span>[multiform
+          recruit_city]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text address-text"><span
+            class="address-group-info address-group-lastInfo">番地、建物名</span>[multiform
           recruit_address_rest]</p>
       </dd>
     </div>
 
     <!-- 電話番号 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>電話番号</span>
         <span class="p-form__badge is-optional">任意</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_tel]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_tel]</p>
       </dd>
     </div>
 
     <!-- メールアドレス -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>メールアドレス</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_email]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_email]</p>
       </dd>
     </div>
 
 
     <!-- 学校名 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>学校名</span>
         <span class="p-form__badge is-optional">任意</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_school_name]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_school_name]</p>
       </dd>
     </div>
 
 
     <!-- 学科名 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>学科名</span>
         <span class="p-form__badge is-optional">任意</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_department_name]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_department_name]</p>
       </dd>
     </div>
 
 
     <!-- 希望職種 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>希望職種</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_job_type]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_job_type]</p>
       </dd>
     </div>
 
 
     <!-- 希望雇用形態 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>希望雇用形態</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_employment_status]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_employment_status]</p>
       </dd>
     </div>
 
 
     <!-- 希望就業エリア -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>希望就業エリア</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_work_area]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_work_area]</p>
       </dd>
     </div>
 
 
     <!-- ご要望・ご質問 -->
-    <div class="p-form__item inview">
+    <div class="p-form__item p-form__recruit-confirm-item inview">
       <dt class="p-form__label">
         <span>ご要望・ご質問</span>
         <span class="p-form__badge is-required">必須</span>
       </dt>
       <dd class="p-form__input">
-        <p class="p-form__confirm-text">[multiform recruit_message]</p>
+        <p class="p-form__confirm-text p-form__recruit-confirm-text">[multiform recruit_message]</p>
       </dd>
     </div>
 
@@ -215,7 +219,7 @@
 
     if (!otherConfirm) return;
 
-    const text = otherConfirm.querySelector('.p-form__confirm-text');
+    const text = otherConfirm.querySelector('.p-form__recruit-confirm-text');
 
     if (!text || !text.textContent.trim()) {
       otherConfirm.style.display = 'none';
