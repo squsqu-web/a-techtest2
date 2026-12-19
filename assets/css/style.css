@@ -158,7 +158,6 @@ img {
     width: 2.4rem;
     height: 2.4rem;
     font-size: 1.4rem;
-    color: red;
   }
 }
 .c-pagination .nav-links .page-numbers:hover {
@@ -812,6 +811,7 @@ img {
     width: 92%;
     height: 12rem;
     padding: 3.5rem 0 0;
+    margin: 0 auto 0.8rem;
     background-image: url("../../img/page-heading-sp.png");
   }
 }
@@ -899,7 +899,7 @@ body {
 @media screen and (max-width: 1024px) {
   .p-info-tab {
     justify-content: flex-start;
-    margin-bottom: 2rem;
+    margin: 0 0 2rem;
   }
 }
 .p-info-tab a {
@@ -910,6 +910,11 @@ body {
   background-color: #FFFFFF;
   color: #EF8F9C;
   border: 1px solid #EF8F9C;
+}
+@media screen and (max-width: 1024px) {
+  .p-info-tab a {
+    font-size: 1.4rem;
+  }
 }
 .p-info-tab a:hover {
   background-color: #EF8F9C;
@@ -3094,10 +3099,12 @@ body {
   display: flex;
   justify-content: space-between;
   margin-bottom: 1.2rem;
+  align-items: center;
 }
 @media screen and (max-width: 1024px) {
   .letter-contents__letter-heading {
     flex-direction: column;
+    align-items: start;
   }
 }
 .letter-contents__title {
@@ -3126,6 +3133,7 @@ body {
 @media screen and (max-width: 1024px) {
   .letter-contents__icon {
     font-size: 1.4rem;
+    width: 1.4rem;
   }
 }
 .letter-contents__heading {
@@ -3144,6 +3152,7 @@ body {
 @media screen and (max-width: 1024px) {
   .letter-contents__heading {
     font-size: 2rem;
+    margin-bottom: 3.4rem;
   }
 }
 .letter-contents__date {
@@ -3170,8 +3179,8 @@ body {
 @media screen and (max-width: 1024px) {
   .letter-contents__thumbnail {
     width: 100%;
-    height: auto;
-    border-radius: 20px;
+    height: 24rem;
+    border-radius: 30px;
   }
 }
 .letter-contents__section {
@@ -3214,6 +3223,13 @@ body {
   font-size: 1.6rem;
 }
 
+@media screen and (max-width: 1024px) {
+  .single__back-linkbtn.letter-single-back-btn::after {
+    right: 2.5rem;
+    font-size: 1.7rem;
+  }
+}
+
 .l-single-letter .p-letter-archive__content,
 .l-single-letter .p-letter-archive__list,
 .l-single-letter .letter-contents {
@@ -3226,6 +3242,25 @@ body {
 
 .p-letter-single__list {
   margin-bottom: 0;
+}
+
+@media screen and (max-width: 1024px) {
+  .breadcrumb-title {
+    margin: 0.8rem 0 0;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .l-letter__wrapper-single {
+    margin: 8.6rem auto 8rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .p-letter-single__sidebar {
+    padding: 1.3rem 1.2rem;
+  }
 }
 
 .l-info {
@@ -3254,7 +3289,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 0.8rem;
-  margin-bottom: 6.4rem;
+  margin-bottom: 7.4rem;
   padding: 12rem 0 0;
   justify-content: center;
 }
@@ -3272,11 +3307,16 @@ body {
   letter-spacing: 0.1em;
   line-height: 1.2;
   font-weight: 400;
-  padding: 0.85rem 1.6rem;
+  padding: 0.75rem 1.6rem;
   border-radius: 0.8rem;
   background-color: #FFFFFF;
   color: #EF8F9C;
   border: 1px solid #EF8F9C;
+}
+@media screen and (max-width: 1024px) {
+  .p-info-filter__button {
+    padding: 0.7rem 1.4rem;
+  }
 }
 
 .is-active {
@@ -3290,11 +3330,10 @@ body {
 .p-info-list {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 5.8rem;
 }
 .p-info-list__item {
   border-bottom: 1px dashed #e8cdb0;
-  padding-bottom: 30px;
 }
 .p-info-list__item:last-child {
   border-bottom: none;
@@ -3312,10 +3351,11 @@ body {
   display: grid;
   grid-template-columns: 14.4rem 1fr;
   grid-template-areas: "badge date" "badge title" "badge lead";
-  row-gap: 4px;
+  row-gap: 1rem;
   align-items: start;
   text-decoration: none;
   border-bottom: 1px solid black;
+  padding: 0 0 3.8rem;
 }
 @media screen and (max-width: 1024px) {
   .p-info-card {
@@ -3329,6 +3369,7 @@ body {
          column-gap: 0;
     row-gap: 8px;
     align-items: center;
+    padding: 0;
   }
 }
 .p-info-card__badge {
@@ -3438,6 +3479,7 @@ body {
   .p-info-card__lead {
     font-size: 1.4rem;
     -webkit-line-clamp: 3;
+    margin-top: 0.6rem;
   }
 }
 
@@ -3450,6 +3492,7 @@ body {
 }
 @media screen and (max-width: 1024px) {
   .c-pagination {
+    margin-top: 4.8rem;
     margin-bottom: 8rem;
   }
 }
@@ -3504,7 +3547,7 @@ body {
   letter-spacing: 0.1em;
   line-height: 1.2;
   font-weight: 400;
-  border-bottom: 1px solid #333333;
+  border-bottom: 2px solid #333333;
   padding-bottom: 1.2rem;
   margin-bottom: 3.2rem;
 }
@@ -3526,6 +3569,7 @@ body {
   .p-info-article__thumbnail img {
     width: 100%;
     height: auto;
+    border-radius: 2rem;
   }
 }
 
@@ -3534,7 +3578,7 @@ body {
 }
 @media screen and (max-width: 1024px) {
   .p-news-article__body {
-    margin-bottom: 3.6rem;
+    margin-bottom: 4.8rem;
   }
 }
 .p-news-article__subtitle {
@@ -3544,9 +3588,20 @@ body {
   letter-spacing: 0.1em;
   line-height: 2;
   font-weight: 400;
-  border-left: 4px solid #EF8F9C;
-  padding-left: 1rem;
+  padding-left: 1.8rem;
   margin-bottom: 0.8rem;
+  position: relative;
+}
+.p-news-article__subtitle::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 100%;
+  background-color: #EF8F9C;
+  border-radius: 2px;
 }
 .p-news-article__text {
   font-size: 1.6rem;
@@ -3576,9 +3631,15 @@ body {
   font-weight: 900;
   position: absolute;
   transform: translateY(-50%);
-  right: 3rem;
+  right: 2rem;
   top: 50%;
   font-size: 1.6rem;
+}
+@media screen and (max-width: 1024px) {
+  .single__back-linkbtn::after {
+    right: 2.4rem;
+    font-size: 1.8rem;
+  }
 }
 
 /* ==============================
@@ -5938,7 +5999,7 @@ body {
   line-height: 1;
   font-weight: 400;
   border-radius: 1.2rem;
-  margin-bottom: 1.6rem;
+  margin-bottom: 2rem;
   position: relative;
   padding: 0.8rem 0rem 0.8rem 3.5rem;
 }
@@ -5953,9 +6014,9 @@ body {
 .l-privacy-policy__heading::before {
   content: "";
   position: absolute;
-  left: 2.3rem;
+  left: 2.2rem;
   top: 1rem;
-  bottom: 1rem;
+  bottom: 0.7rem;
   width: 0.4rem;
   background-color: #55000C;
   border-radius: 0.2rem;
@@ -6042,16 +6103,16 @@ body {
   position: relative;
   counter-increment: number;
   margin-bottom: 0.8rem;
-  padding: 0 1.2rem;
   letter-spacing: 0.1em;
   line-height: 1.5;
   padding: 0 1.2rem;
-  text-indent: 3rem;
+  text-indent: 3.4rem;
 }
 @media screen and (max-width: 1024px) {
   .l-privacy-policy__list li {
     font-size: 1.4rem;
     margin-bottom: 0.8rem;
+    text-indent: 3rem;
   }
 }
 .l-privacy-policy__list li::before {
@@ -6060,6 +6121,23 @@ body {
   left: -1.5rem;
   top: 0;
   letter-spacing: 0.3em;
+}
+.l-privacy-policy__list-test li {
+  font-size: 1.6rem;
+  color: #333333;
+  position: relative;
+  counter-increment: number;
+  margin-bottom: 0.8rem;
+  padding: 0 1.2rem;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+  padding: 0 1.2rem;
+}
+@media screen and (max-width: 1024px) {
+  .l-privacy-policy__list-test li {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+  }
 }
 .l-privacy-policy__info {
   margin: 1.6rem 0 0;
@@ -6107,13 +6185,19 @@ body {
 }
 
 .p-narrow li {
-  padding: 0 2.5rem 0 4.1rem;
-  text-indent: 0;
+  padding: 0 2rem 0 1rem;
+  text-indent: 2.3em;
 }
 .p-narrow li::before {
   left: 1.5rem;
   top: 0;
   letter-spacing: 0.3em;
+}
+@media screen and (max-width: 1024px) {
+  .p-narrow li {
+    padding: 0 2rem 0 4.4rem;
+    text-indent: 0;
+  }
 }
 
 @counter-style fullwidth-number {
@@ -6123,11 +6207,32 @@ body {
 .upper-num li::before {
   content: counter(number, fullwidth-number);
   position: absolute;
-  left: 1rem;
+  left: -2.3rem;
   top: 0;
   letter-spacing: 0.2em;
 }
+@media screen and (max-width: 1024px) {
+  .upper-num li::before {
+    left: 1.1rem;
+  }
+}
 
+.upper-num-base li::before {
+  content: counter(number, fullwidth-number);
+  position: absolute;
+  left: -2.3rem;
+  top: 0;
+  letter-spacing: 0.2em;
+}
+@media screen and (max-width: 1024px) {
+  .upper-num-base li::before {
+    left: -2rem;
+  }
+}
+
+.p10 {
+  text-indent: 4em;
+}
 @media screen and (max-width: 1024px) {
   .p10 {
     padding: 0 2.5rem 0 5.6rem !important;
@@ -6145,13 +6250,31 @@ body {
 @media screen and (max-width: 1024px) {
   .policy-contact-text p {
     font-size: 1.6rem;
-    margin-bottom: 1.8rem;
+    margin-bottom: 0.8rem;
   }
 }
 
 @media screen and (max-width: 1024px) {
   .m0 {
     margin: 0;
+  }
+}
+
+.br-text {
+  display: block;
+  margin-left: 3.6rem;
+  text-indent: 0;
+}
+@media screen and (max-width: 1024px) {
+  .br-text {
+    margin: 0;
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .sp_nobrtext {
+    display: inline;
   }
 }
 
@@ -6172,6 +6295,8 @@ body {
   width: 100%;
   max-width: 1440px;
   margin-inline: auto;
+  border-top: 2px dashed #EF8F9C;
+  border-bottom: 2px dashed #EF8F9C;
 }
 .p-sitemap__icon-wrap {
   width: 10.8rem;
@@ -6194,8 +6319,8 @@ body {
   }
 }
 .p-sitemap__icon {
-  width: 7.2rem;
-  height: 7.2rem;
+  width: 6.4rem;
+  height: 6.4rem;
 }
 @media screen and (max-width: 1024px) {
   .p-sitemap__icon {
@@ -6251,10 +6376,7 @@ body {
 }
 
 .c-sitemap-list li {
-  background-image: repeating-linear-gradient(to right, #55000C 0, #55000C 2.4px, transparent 2.4px, transparent 12.4px);
-  background-position: bottom;
-  background-repeat: repeat-x;
-  background-size: auto 2.4px;
+  border-bottom: 1px dashed #55000C;
 }
 
 .c-sitemap-list a {
@@ -6361,13 +6483,6 @@ body {
   }
 }
 
-.c-sitemap-list li {
-  background-image: repeating-linear-gradient(to right, #55000C 0, #55000C 2.4px, transparent 2.4px, transparent 12.4px);
-  background-position: bottom;
-  background-repeat: repeat-x;
-  background-size: auto 2.4px;
-}
-
 .c-sitemap-list a {
   display: flex;
   align-items: center;
@@ -6410,24 +6525,6 @@ body {
   font-weight: bold;
 }
 
-/* リストの各項目（liに下線をつける場合） */
-.c-sitemap-list li {
-  /* 
-    repeating-linear-gradient を使う場合、
-    Figmaの「破線(2, 4)」に近づけるなら以下のように調整します
-  */
-  background-image: repeating-linear-gradient(to right, #55000C 0, #55000C 2px, transparent 2px, transparent 6px);
-  background-position: bottom;
-  background-repeat: repeat-x;
-  background-size: auto 1px;
-}
-
-/* もしくは、シンプルなCSSのborder-bottomを使う場合（おすすめ） */
-/*
-.c-sitemap-list li {
-  border-bottom: 1px dashed v.$color-main; 
-}
-*/
 .c-sitemap-list a {
   display: flex;
   align-items: center;

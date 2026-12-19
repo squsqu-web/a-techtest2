@@ -21,12 +21,12 @@
       <span class="sep">&gt;</span>
 
       <a href="<?php echo esc_url(get_post_type_archive_link('letter')); ?>">
-        こもれびだより一覧
+        こもれびだより
       </a>
 
       <span class="sep">&gt;</span>
-
-      <span>
+      <br class="sp_only">
+      <span class="breadcrumb-title">
         <?php the_title(); ?>
       </span>
     </nav>
@@ -35,7 +35,7 @@
 
 
   <!-- 記事リスト -->
-  <div class="l-letter__wrapper">
+  <div class="l-letter__wrapper l-letter__wrapper-single">
     <div class="l-letter__wrapper-inner">
       <div class="p-letter-archive">
 
@@ -205,7 +205,7 @@
 
 
         <!-- サイドバー -->
-        <aside class="p-letter-archive__sidebar">
+        <aside class="p-letter-archive__sidebar p-letter-single__sidebar">
 
           <h4
             class="p-letter-archive__sidebar-title inview"

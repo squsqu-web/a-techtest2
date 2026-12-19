@@ -41,7 +41,7 @@
     font-weight: v.$Regular;
 
     border-radius: 1.2rem;
-    margin-bottom: 1.6rem;
+    margin-bottom: 2rem;
 
     // 左側の棒を配置するため
     position: relative;
@@ -57,9 +57,9 @@
     &::before {
       content: "";
       position: absolute;
-      left: 2.3rem;
+      left: 2.2rem;
       top: 1rem;
-      bottom: 1rem;
+      bottom: .7rem;
       width: 0.4rem;
       background-color: v.$color-main;
       border-radius: 0.2rem;
@@ -156,15 +156,15 @@
     position: relative;
     counter-increment: number;
     margin-bottom: .8rem;
-    padding: 0 1.2rem;
     letter-spacing: 0.1em;
     line-height: 1.5;
     padding: 0 1.2rem;
-    text-indent: 3rem;
+    text-indent: 3.4rem;
 
     @include mq(lg) {
       font-size: 1.4rem;
       margin-bottom: .8rem;
+      text-indent: 3rem;
     }
 
     &::before {
@@ -175,6 +175,27 @@
       letter-spacing: 0.3em;
     }
   }
+
+
+  &__list-test li {
+    font-size: 1.6rem;
+    color: v.$color-main-2;
+    position: relative;
+    counter-increment: number;
+    margin-bottom: .8rem;
+    padding: 0 1.2rem;
+    letter-spacing: 0.1em;
+    line-height: 1.5;
+    padding: 0 1.2rem;
+    // text-indent: 3.4rem;
+
+    @include mq(lg) {
+      font-size: 1.4rem;
+      margin-bottom: .8rem;
+    }
+
+  }
+
 
   &__info {
     margin: 1.6rem 0 0;
@@ -228,15 +249,22 @@
 }
 
 .p-narrow li {
-  padding: 0 2.5rem 0 4.1rem;
-  text-indent: 0;
+  padding: 0 2rem 0 1rem;
+  text-indent: 2.3em;
 
   &::before {
     left: 1.5rem;
     top: 0;
     letter-spacing: 0.3em;
   }
+
+  @include mq(lg) {
+    padding: 0 2rem 0 4.4rem;
+    text-indent: 0;
+  }
+
 }
+
 
 // 全角数字のカウンタースタイルを定義
 @counter-style fullwidth-number {
@@ -249,13 +277,34 @@
   &::before {
     content: counter(number, fullwidth-number);
     position: absolute;
-    left: 1rem;
+    left: -2.3rem;
     top: 0;
     letter-spacing: 0.2em;
+
+    @include mq(lg) {
+      left: 1.1rem;
+    }
+  }
+}
+
+.upper-num-base li {
+  &::before {
+    content: counter(number, fullwidth-number);
+    position: absolute;
+    left: -2.3rem;
+    top: 0;
+    letter-spacing: 0.2em;
+
+    @include mq(lg) {
+      left: -2rem;
+    }
   }
 }
 
 .p10 {
+
+  text-indent: 4em;
+
   @include mq(lg) {
     padding: 0 2.5rem 0 5.6rem !important;
   }
@@ -272,12 +321,29 @@
 .policy-contact-text p {
   @include mq(lg) {
     font-size: 1.6rem;
-    margin-bottom: 1.8rem;
+    margin-bottom: .8rem;
   }
 }
 
 .m0 {
   @include mq(lg) {
     margin: 0;
+  }
+}
+
+.br-text {
+  display: block;
+  margin-left: 3.6rem;
+  text-indent: 0;
+
+  @include mq(lg) {
+    margin: 0;
+    display: none;
+  }
+}
+
+.sp_nobrtext {
+  @include mq(lg) {
+    display: inline;
   }
 }

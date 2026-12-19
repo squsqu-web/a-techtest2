@@ -20,6 +20,8 @@
       width: 100%;
       max-width: 1440px;
       margin-inline: auto;
+      border-top: 2px dashed v.$color-text;
+      border-bottom: 2px dashed v.$color-text;
 
       @include mq(lg) {}
 
@@ -45,8 +47,8 @@
     }
 
     &__icon {
-      width: 7.2rem;
-      height: 7.2rem;
+      width: 6.4rem;
+      height: 6.4rem;
 
       @include mq(lg) {
         width: 4.7rem;
@@ -103,14 +105,7 @@
   }
 
   .c-sitemap-list li {
-    background-image: repeating-linear-gradient(to right,
-        v.$color-main 0,
-        v.$color-main 2.4px,
-        transparent 2.4px,
-        transparent 12.4px);
-    background-position: bottom;
-    background-repeat: repeat-x;
-    background-size: auto 2.4px;
+    border-bottom: 1px dashed v.$color-main;
   }
 
   .c-sitemap-list a {
@@ -230,17 +225,6 @@
     }
   }
 
-  .c-sitemap-list li {
-    background-image: repeating-linear-gradient(to right,
-        v.$color-main 0,
-        v.$color-main 2.4px,
-        transparent 2.4px,
-        transparent 12.4px);
-    background-position: bottom;
-    background-repeat: repeat-x;
-    background-size: auto 2.4px;
-  }
-
   .c-sitemap-list a {
     display: flex;
     align-items: center;
@@ -281,31 +265,6 @@
     color: v.$color-main;
     font-weight: bold;
   }
-
-
-  // 破線の形状調整
-  /* リストの各項目（liに下線をつける場合） */
-  .c-sitemap-list li {
-    /* 
-      repeating-linear-gradient を使う場合、
-      Figmaの「破線(2, 4)」に近づけるなら以下のように調整します
-    */
-    background-image: repeating-linear-gradient(to right,
-        v.$color-main 0,
-        v.$color-main 2px,
-        transparent 2px,
-        transparent 6px);
-    background-position: bottom;
-    background-repeat: repeat-x;
-    background-size: auto 1px; // 線の太さを1pxにする場合
-  }
-
-  /* もしくは、シンプルなCSSのborder-bottomを使う場合（おすすめ） */
-  /*
-  .c-sitemap-list li {
-    border-bottom: 1px dashed v.$color-main; 
-  }
-  */
 
   .c-sitemap-list a {
     display: flex;

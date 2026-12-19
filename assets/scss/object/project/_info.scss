@@ -11,7 +11,8 @@
 
   @include mq(lg) {
     justify-content: flex-start;
-    margin-bottom: 2rem;
+    // margin: 5rem 0 2rem;
+    margin: 0 0 2rem;
   }
 
 
@@ -23,6 +24,10 @@
     background-color: v.$color-white;
     color: v.$color-main-5;
     border: 1px solid v.$color-main-5;
+
+    @include mq(lg) {
+      font-size: 1.4rem;
+    }
 
 
     &:hover {

@@ -17,9 +17,11 @@
     display: flex;
     justify-content: space-between;
     margin-bottom: 1.2rem;
+    align-items: center;
 
     @include mq(lg) {
       flex-direction: column;
+      align-items: start;
     }
   }
 
@@ -46,6 +48,7 @@
 
     @include mq(lg) {
       font-size: 1.4rem;
+      width: 1.4rem;
     }
   }
 
@@ -67,6 +70,7 @@
 
     @include mq(lg) {
       font-size: 2rem;
+      margin-bottom: 3.4rem;
     }
   }
 
@@ -92,8 +96,8 @@
 
     @include mq(lg) {
       width: 100%;
-      height: auto;
-      border-radius: 20px;
+      height: 24rem;
+      border-radius: 30px;
     }
   }
 
@@ -145,6 +149,13 @@
   }
 }
 
+.single__back-linkbtn.letter-single-back-btn::after {
+  @include mq(lg) {
+    right: 2.5rem;
+    font-size: 1.7rem;
+  }
+}
+
 // 調整用
 .l-single-letter {
 
@@ -163,5 +174,24 @@
 .p-letter-single {
   &__list {
     margin-bottom: 0;
+  }
+}
+
+.breadcrumb-title {
+  @include mq(lg) {
+    margin: .8rem 0 0;
+    display: block;
+  }
+}
+
+.l-letter__wrapper-single {
+  @include mq(lg) {
+    margin: 8.6rem auto 8rem;
+  }
+}
+
+.p-letter-single__sidebar {
+  @include mq(lg) {
+    padding: 1.3rem 1.2rem;
   }
 }

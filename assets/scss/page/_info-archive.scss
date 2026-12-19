@@ -26,7 +26,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: .8rem;
-  margin-bottom: 6.4rem;
+  margin-bottom: 7.4rem;
   padding: 12rem 0 0;
   justify-content: center;
 
@@ -44,11 +44,15 @@
     line-height: 1.2;
     font-weight: v.$Regular;
 
-    padding: .85rem 1.6rem;
+    padding: .75rem 1.6rem;
     border-radius: .8rem;
     background-color: v.$color-white;
     color: v.$color-main-5;
     border: 1px solid v.$color-main-5;
+
+    @include mq(lg) {
+      padding: 0.7rem 1.4rem;
+    }
   }
 }
 
@@ -63,11 +67,10 @@
 .p-info-list {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 5.8rem;
 
   &__item {
     border-bottom: 1px dashed v.$color-accent-3;
-    padding-bottom: 30px;
 
     &:last-child {
       border-bottom: none;
@@ -94,10 +97,11 @@
     "badge date"
     "badge title"
     "badge lead";
-  row-gap: 4px;
+  row-gap: 1rem;
   align-items: start;
   text-decoration: none;
   border-bottom: 1px solid black;
+  padding: 0 0 3.8rem;
 
   @include mq(lg) {
     /* ==================
@@ -112,6 +116,7 @@
     column-gap: 0;
     row-gap: 8px;
     align-items: center;
+    padding: 0;
   }
 
   &__badge {
@@ -236,6 +241,7 @@
     @include mq(lg) {
       font-size: 1.4rem;
       -webkit-line-clamp: 3;
+      margin-top: .6rem;
     }
   }
 }
@@ -248,6 +254,7 @@
   justify-content: center;
 
   @include mq(lg) {
+    margin-top: 4.8rem;
     margin-bottom: 8rem;
   }
 

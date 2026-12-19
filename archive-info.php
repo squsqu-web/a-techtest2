@@ -38,6 +38,8 @@
         $terms = get_terms(array(
           'taxonomy'   => 'info_category',
           'hide_empty' => true,
+          'include'    => array(19, 20, 21),
+          'orderby'    => 'include',
         ));
 
         if (!empty($terms) && !is_wp_error($terms)) :

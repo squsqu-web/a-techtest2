@@ -15,8 +15,9 @@
     <nav class="breadcrumb">
       <a href="<?php echo esc_url(home_url('/')); ?>">TOP</a>
       <span class="sep">&gt;</span>
-      <a href="<?php echo esc_url(get_post_type_archive_link('info')); ?>">お知らせ一覧</a>
+      <a href="<?php echo esc_url(get_post_type_archive_link('info')); ?>">お知らせ</a>
       <span class="sep">&gt;</span>
+      <br class="sp_only">
       <span><?php echo esc_html(get_the_title()); ?></span>
     </nav>
   </div>
@@ -75,7 +76,7 @@
       endif; ?>
 
       <!-- 戻るボタン -->
-      <div class="single__back-btn-wrap inview">
+      <div class="single__back-btn-wrap inview single__back-btn-info">
         <div class="single__back-btn">
           <a href="<?php echo esc_url(get_post_type_archive_link('info')); ?>" class="single__back-linkbtn c-button">
             お知らせ一覧へ

@@ -40,7 +40,7 @@
       <article class="l-privacy-policy__article">
         <h3 class="l-privacy-policy__subheading inview">（１）個人情報の収集、利用及び提供について</h3>
 
-        <ol class="l-privacy-policy__list">
+        <ol class="l-privacy-policy__list upper-num-base">
           <li class="inview">当社は、育児支援コンサルティング及び家庭総合支援事業コンサルティングにおける個人情報の取得にあたり、利用目的を明らかにし、 同意を得た必要な範囲内で適切な取得、利用目的の範囲内で利用を致します。</li>
           <li class="inview">当社は、同意を得た利用目的の範囲及び法令・規範に基づく例外の範囲を超えた利用、第三者への開示、提供は行いません。</li>
           <li class="inview privacy-policy__m16">当社は、利用目的の範囲内で個人情報を含む業務委託を行う場合は、契約書を締結し、当社と同等の適切な管理を求め、委託先を監督致します。</li>
@@ -95,7 +95,25 @@
     <section class="l-privacy-policy__section">
       <h2 class="l-privacy-policy__heading inview">株式会社桜のこもれび</h2>
 
-      <article class="l-privacy-policy__article p-narrow">
+      <article class="l-privacy-policy__article pc_only">
+        <h3 class="l-privacy-policy__subheading inview">（１）利用目的</h3>
+
+        <ul class="l-privacy-policy__list-test">
+          <li class="inview">１．お客様に対する育児支援コンサル<br class="sp_only">ティング（認可保育所事業、小規模保育所事業、認証保育所事業、自治体保育室事業等）提供のため</li>
+          <li class="inview">２．当社サービス等のお問合せを頂いたお客様への回答を行うため</li>
+          <li class="inview">３．当社の社員、スタッフ採用活動における応募受付、案内、連絡、就業支援を行うため</li>
+          <li class="inview">４．資格証の写しについては、就業先、公的機関への提示および産休代替職員勤務に伴う公的機関への資格証明</li>
+          <li class="inview">５．託児所、保育所での運営管理業務のため</li>
+          <li class="inview">６．キャリアカウンセリング、教育研修支援のため</li>
+          <li class="inview">７．適正な雇用管理（法令の定めによる官公署への報告等を含む）を行うため</li>
+          <li class="inview">８．氏名、役職等の基本情報および写真・動画を当社および当社グループ会社等のホームページ、パンフレット等掲載の<span class="br-text">ため</span></li>
+          <li class="inview">９．災害発生時の安否確認のため</li>
+          <li class="inview">１０．秘密情報保護の安全管理を行うため</li>
+        </ul>
+      </article>
+
+
+      <article class="l-privacy-policy__article p-narrow sp_only">
         <h3 class="l-privacy-policy__subheading inview">（１）利用目的</h3>
 
         <ol class="l-privacy-policy__list upper-num">
@@ -108,7 +126,7 @@
           <li class="inview">適正な雇用管理（法令の定めによる官公署への報告等を含む）を行うため</li>
           <li class="inview">氏名、役職等の基本情報および写真・動画を当社および当社グループ会社等のホームページ、パンフレット等掲載のため</li>
           <li class="inview">災害発生時の安否確認のため</li>
-          <li class="inview p10">秘密情報保護の安全管理を行うため</li>
+          <li class="inview">秘密情報保護の安全管理を行うため</li>
         </ol>
       </article>
 
@@ -190,8 +208,21 @@
           <li class="inview">国の機関若しくは地方公共団体等が法令により、開示または提供を求められた場合</li>
           <li class="inview">特定した利用目的の達成に必要な範囲内において、守秘義務契約を締結した上で業務委託・業務提携を行う場合</li>
           <li class="inview">事業上の理由から企業の再編を行うような場合、再編前の利用目的の範囲内で当該個人情報を取扱う場合</li>
-          <li class="inview">以下のいずれかであって、本人の同意を得ることが困難である場合人の生命、身体又は財産の保護のために必要がある場合<br>公衆衛生の向上又は児童の健全な育成の推進のために特に必要がある場合</li>
-          <li class="inview">本人の同意をとることによって下記の当該事務の遂行に支障を及ぼすおそれがある場合<br>国の機関若しくは地方公共団体又はその委託を受けた者が法令の定める事務を遂行することに対して協力する必要がある場合</li>
+          <li class="inview pc_only">
+            以下のいずれかであって、本人の同意を得ることが困難である場合
+            <span class="br-text">人の生命、身体又は財産の保護のために必要がある場合</span>
+            <span class="br-text">公衆衛生の向上又は児童の健全な育成の推進のために特に必要がある場合</span>
+          </li>
+
+          <li class="inview sp_only">
+            以下のいずれかであって、本人の同意を得ることが困難である場合人の生命、身体又は財産の保護のために必要がある場合
+            <br>公衆衛生の向上又は児童の健全な育成の推進のために特に必要がある場合
+          </li>
+
+          <li class="inview">
+            本人の同意をとることによって下記の当該事務の遂行に支障を及ぼすおそれがある場合
+            <span class="br-text">国の機関若しくは地方公共団体又はその委託を受けた者が法令の定める事務を遂行することに対して協力する必要がある場合</span>
+          </li>
         </ol>
       </article>
     </section>
